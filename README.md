@@ -2,7 +2,9 @@
 
 适用于 **Windows PC 移植版 0.33.5.41** 的非官方汉化。安装后默认显示简体中文，游戏内的 22 段视频教程也有了跟随播放进度的中文讲解。
 
-**[下载汉化补丁 ZIP · v1.0.0](https://github.com/Wizard-CY/DroneFlames-ZH-CN/releases/download/v1.0.0/DroneFlames-ZH-CN-PC-0.33.5.41-v1.0.0.zip)**　·　[发行说明](https://github.com/Wizard-CY/DroneFlames-ZH-CN/releases/tag/v1.0.0)　·　[校验值](SHA256SUMS.txt)
+**汉化适配与维护**　YunShan_You（悠云山）　·　[完整署名](CREDITS.txt)
+
+**[下载汉化补丁 ZIP · v1.0.1](https://github.com/Wizard-CY/DroneFlames-ZH-CN/releases/download/v1.0.1/DroneFlames-ZH-CN-PC-0.33.5.41-v1.0.1.zip)**　·　[发行说明](https://github.com/Wizard-CY/DroneFlames-ZH-CN/releases/tag/v1.0.1)　·　[校验值](SHA256SUMS.txt)
 
 > [!IMPORTANT]
 > 先用记事本打开游戏目录下的 `version_info.json`，确认 `version` 为 `0.33.5.41`。该版本的主菜单底部可能显示 `0.33.5.39`，请以版本文件为准。补丁只支持上述 PC 版本，游戏本体请自行准备。
@@ -14,6 +16,8 @@
 1. 退出游戏，打开包含 `DroneFlames.exe` 的文件夹。若已有 `override.cfg` 或 `df_zh`，请先备份并确认其来源，避免覆盖其他扩展。
 2. 解压上方下载的补丁 ZIP。把里面的 **`override.cfg` 和整个 `df_zh` 文件夹** 放到 `DroneFlames.exe` 旁边。保留 `df_zh` 里的 `texts.zip`，不要再解压它。
 3. 使用原来的快捷方式或 `Start_DroneFlames.bat` 启动。无需打开模组功能。想继续使用当前汉化时，更新提示请选择 **稍后再说 / 取消下载**。
+
+压缩包内的 `CREDITS.txt` 记录了原作、移植和汉化的署名，无需复制到游戏目录。已安装 v1.0.0 的玩家无需重装。
 
 安装后，目录中应能看到这些文件。
 
@@ -55,4 +59,13 @@ df_zh/                ← 补丁
 
 欢迎[提交错译或显示问题](https://github.com/Wizard-CY/DroneFlames-ZH-CN/issues/new)。请附上游戏版本、进入该界面的步骤及去除个人信息的截图。
 
-感谢 [PC 移植项目](https://github.com/makkaX2/DroneFlames-PC-Port) 和 [zxw0627 的中文词库项目](https://github.com/zxw0627/droneflames-web)。[来源、适配说明与校验方法](docs/notes.md)
+## 署名与致谢
+
+| 项目 | 贡献者与来源 |
+| --- | --- |
+| 原作《DroneFlames》 | SNAIPIX STUDIO · 游戏设计 Oleksandr Kolesnyk，主要开发 Oleksandr Posmarenko，军事技术顾问 Mykyta Povar |
+| PC 移植 | `@good_boy_irl` 与 `@droneflamesmod` 社区 · [makkaX2/DroneFlames-PC-Port](https://github.com/makkaX2/DroneFlames-PC-Port) |
+| 基础中文词库 | [zxw0627/droneflames-web](https://github.com/zxw0627/droneflames-web) 中的 `zh.po` |
+| 本版汉化适配与维护 | **YunShan_You（悠云山）** |
+
+[完整署名](CREDITS.txt)　·　[来源、适配说明与校验方法](docs/notes.md)

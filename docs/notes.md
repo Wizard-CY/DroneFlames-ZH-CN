@@ -6,12 +6,21 @@
 
 | 项目 | 版本 |
 | --- | --- |
-| 简中补丁 | [v1.0.0](https://github.com/Wizard-CY/DroneFlames-ZH-CN/releases/tag/v1.0.0) |
+| 简中补丁 | [v1.0.1](https://github.com/Wizard-CY/DroneFlames-ZH-CN/releases/tag/v1.0.1) |
 | Windows PC 移植版 | [v0.33.5.41](https://github.com/makkaX2/DroneFlames-PC-Port/releases/tag/v0.33.5.41) |
 | 参考源码 | [makkaX2/DroneFlames-PC-Port · f1cb913](https://github.com/makkaX2/DroneFlames-PC-Port/tree/f1cb9131836c952233f0b6a4e55d41ca10f25cf4) |
 | 基础中文词库 | [zxw0627/droneflames-web · 3f7f2ff](https://github.com/zxw0627/droneflames-web/blob/3f7f2ff9e01a3a48020a6fb3e314527ac5d0a334/payload.zip) 中的 `zh.po` |
 
-本项目由社区维护，与 DroneFlames 原作者及 PC 移植团队没有官方隶属关系。感谢原游戏团队、PC 移植社区 @droneflamesmod、makkaX2 和 zxw0627。游戏、截图所示画面、上游代码及已有译文的权利归各自权利人所有。本仓库没有为这些材料另行授予开源许可。
+## 署名与来源
+
+- **原作《DroneFlames》**　SNAIPIX STUDIO。片头列出的游戏设计为 Oleksandr Kolesnyk，主要开发为 Oleksandr Posmarenko，军事技术顾问为 Mykyta Povar。
+- **PC 移植**　[移植项目源码](https://github.com/makkaX2/DroneFlames-PC-Port/blob/f1cb9131836c952233f0b6a4e55d41ca10f25cf4/core/mod_manager.gd#L158-L159)将 `@good_boy_irl` 列为移植作者。移植版由 `@droneflamesmod` 社区维护，通过 [makkaX2/DroneFlames-PC-Port](https://github.com/makkaX2/DroneFlames-PC-Port) 发布。
+- **基础中文词库**　采用 [zxw0627/droneflames-web](https://github.com/zxw0627/droneflames-web) 提供的 `zh.po`，并针对 PC 版补译和校对。
+- **汉化适配与维护**　YunShan_You（悠云山）。负责本版 PC 界面适配、补译、地名映射和教程中文讲解。
+
+本项目由社区维护，与 DroneFlames 原作者及 PC 移植团队没有官方隶属关系。感谢原游戏团队、PC 移植社区和译文贡献者。游戏、截图所示画面、上游代码及已有译文的权利归各自权利人所有。本仓库没有为这些材料另行授予开源许可。
+
+v1.0.1 在发行包中加入了[署名文件](../CREDITS.txt)。三份安装文件与 [v1.0.0](https://github.com/Wizard-CY/DroneFlames-ZH-CN/releases/tag/v1.0.0) 逐字节相同，已安装的玩家无需重装。
 
 ## 补丁内容
 
@@ -32,12 +41,12 @@
 玩家可以在下载目录中运行以下 PowerShell 命令，然后将输出与 [SHA256SUMS.txt](../SHA256SUMS.txt) 比对。校验为可选步骤。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\DroneFlames-ZH-CN-PC-0.33.5.41-v1.0.0.zip
+Get-FileHash -Algorithm SHA256 -LiteralPath .\DroneFlames-ZH-CN-PC-0.33.5.41-v1.0.1.zip
 ```
 
-如已克隆仓库，可用 Python 3.9 或更新版本检查 `patch` 目录。追加发行 ZIP 的路径，还会检查 ZIP 的文件清单、SHA-256 及三份安装文件是否逐字节相同。脚本只用 Python 标准库，不执行补丁代码。
+如已克隆仓库，可用 Python 3.9 或更新版本检查 `patch` 目录。追加发行 ZIP 的路径，还会检查 ZIP 的文件清单和 SHA-256，并将三份安装文件及 `CREDITS.txt` 与仓库中的文件逐字节比对。脚本只用 Python 标准库，不执行补丁代码。
 
 ```powershell
 python tools/verify.py
-python tools/verify.py .\DroneFlames-ZH-CN-PC-0.33.5.41-v1.0.0.zip
+python tools/verify.py .\DroneFlames-ZH-CN-PC-0.33.5.41-v1.0.1.zip
 ```

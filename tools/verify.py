@@ -58,10 +58,11 @@ def verify(archive=None):
         data = archive.read_bytes()
         check(hashlib.sha256(data).hexdigest() == expected, "release SHA-256")
         with ZipFile(io.BytesIO(data)) as z:
-            verify_zip(z, FILES)
+            verify_zip(z, [*FILES, "CREDITS.txt"])
+            check(z.read("CREDITS.txt") == (ROOT / "CREDITS.txt").read_bytes(), "CREDITS.txt")
             for name in FILES:
                 check(z.read(name) == (tree / name).read_bytes(), name)
-        print("OK: release SHA-256 and all three files match")
+        print("OK: release SHA-256, three patch files and CREDITS.txt match")
 
 
 if __name__ == "__main__":

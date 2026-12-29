@@ -1,0 +1,27 @@
+DroneFlames 简体中文补丁
+适用于 Windows PC 移植版 0.33.5.41
+
+原游戏 · DroneFlames
+  制作团队　　　SNAIPIX STUDIO
+  游戏设计　　　Oleksandr Kolesnyk
+  主要开发　　　Oleksandr Posmarenko
+  军事技术顾问　Mykyta Povar
+  以上署名来自游戏片头。完整制作名单以原游戏为准。
+
+PC 移植
+  移植作者　　　@good_boy_irl
+  维护社区　　　@droneflamesmod
+  发布仓库　　　makkaX2 / DroneFlames-PC-Port
+  https://github.com/makkaX2/DroneFlames-PC-Port/releases/tag/v0.33.5.41
+
+社区中文词库
+  来源　　　　　zxw0627 / droneflames-web 的 payload.zip 中的 zh.po
+  https://github.com/zxw0627/droneflames-web/blob/3f7f2ff9e01a3a48020a6fb3e314527ac5d0a334/payload.zip
+
+本版简中补丁
+  汉化适配与维护　YunShan_You（悠云山）
+  https://github.com/Wizard-CY/DroneFlames-ZH-CN
+
+感谢原游戏团队、PC 移植社区和中文译文贡献者。
+本补丁由社区独立维护，与原游戏和移植团队没有官方隶属关系。
+游戏、上游代码及已有译文的权利归各自权利人所有。
