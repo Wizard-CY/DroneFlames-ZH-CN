@@ -1,0 +1,20 @@
+# Local game installations, profile data and test output
+*.exe
+*.pck
+*.dll
+*.save
+*.bak
+*.log
+*.tmp
+*.zip
+!/patch/df_zh/texts.zip
+/override.cfg
+/df_zh/
+/saves/
+/mods/
+/dist/
+__pycache__/
+.env
+.env.*
+.DS_Store
+Thumbs.db

@@ -1,0 +1,5 @@
+* text=auto eol=lf
+# Preserve the exact bytes of the tested Game / Godot resources, including CRLF.
+patch/** -text !eol whitespace=cr-at-eol
+*.png binary
+*.zip binary
