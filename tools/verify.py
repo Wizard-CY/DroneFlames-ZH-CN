@@ -10,12 +10,13 @@ ROOT = Path(__file__).resolve().parents[1]
 FILES = {
     "override.cfg": "631d819f47721ae3fd88144a6c229384652f05774613807c28d9805b9d87b01b",
     "df_zh/boot.gd": "1b35c918a8cb9e12992de6206b6968f3376af8f062e83dbbf7d5313036d40f80",
-    "df_zh/texts.zip": "35da2d4451ba1c5b3bad96b68e888582d353c5815fabe0613fcc8dc0f682e3bf",
+    "df_zh/texts.zip": "1dbd89da4612f000e90eda005f3afb8c1d5cd4d0cd83f9daaaca64aceb9f1f9a",
 }
 RESOURCES = {
     "core/loc.gd", "core/loc.gd.remap",
     "ui/lang_picker.gd", "ui/lang_picker.gd.remap",
     "translations/zh.po", "df_zh/names.json", "df_zh/ui_zh.gd",
+    "df_zh/dynamic.gd", "df_zh/formats.json",
     "df_zh/subs.gd", "df_zh/subtitles.json", "assets/video/tutorial/tutorial_clips.json",
 }
 
@@ -39,6 +40,25 @@ def verify(archive=None):
         check(hashlib.sha256(data).hexdigest() == signature, name)
     with ZipFile(tree / "df_zh/texts.zip") as z:
         verify_zip(z, RESOURCES)
+        rules = json.loads(z.read("df_zh/formats.json"))
+        check(sum(len(group) for group in rules.values()) == 2172, "dynamic text rule count")
+        for group in rules.values():
+            scores = [item[2] for item in group]
+            check(scores == sorted(scores, reverse=True), "rule precedence")
+            for pattern, fragments, _ in group:
+                check(pattern.startswith(r"\A") and pattern.endswith(r"\z"), "rule boundaries")
+                check(2 <= len(fragments) <= 8 and all(isinstance(x, str) for x in fragments),
+                      "format arguments")
+        po = z.read("translations/zh.po").decode("utf-8")
+        check(sum(ln.startswith("msgid ") for ln in po.splitlines()) == 13225,
+              "13,224 PO messages plus header")
+        check(all(s in po for s in ("空降部队与特种兵", "第 %d 舰队", "国家与城市..",
+                                    "限时请求", "电网警报", "互不侵犯条约")), "sample strings")
+        for name in z.namelist():
+            content = z.read(name)
+            check(all(marker not in content for marker in (
+                b"LocalisedQA", b"res://qa.gd", b'ZH_OUTPUT', b'DroneFlames-CN-QA-41')),
+                  "test reference in " + name)
         names = json.loads(z.read("df_zh/names.json"))
         notes = json.loads(z.read("df_zh/subtitles.json"))
         clips = json.loads(z.read("assets/video/tutorial/tutorial_clips.json"))["clips"]
@@ -52,9 +72,12 @@ def verify(archive=None):
             times = [c[0] for c in cues]
             check(times == sorted(set(times)) and times[0] == 0 and times[-1] < clip["duration"],
                   "cue timing for " + clip["id"])
-    print("OK: 3 patch files, 23,478 names, 22 tutorial clips, 139 cues")
+    print("OK: 3 patch files, 13,224 messages, 2,172 rules, 23,478 names, 22 tutorial clips, 139 cues")
     if archive:
-        expected = (ROOT / "SHA256SUMS.txt").read_text("utf-8").split()[0]
+        lines = (ROOT / "SHA256SUMS.txt").read_text("utf-8").splitlines()
+        check(len(lines) == 1 and lines[0].endswith("  DroneFlames-ZH-CN-PC-0.33.5.41-v1.1.0.zip"),
+              "release manifest")
+        expected = lines[0].split()[0]
         data = archive.read_bytes()
         check(hashlib.sha256(data).hexdigest() == expected, "release SHA-256")
         with ZipFile(io.BytesIO(data)) as z:

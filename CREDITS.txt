@@ -11,8 +11,15 @@ DroneFlames 简体中文补丁
 PC 移植
   移植作者　　　@good_boy_irl
   维护社区　　　@droneflamesmod
+  移植版加载页列出的主开发者　@nufxa
   发布仓库　　　makkaX2 / DroneFlames-PC-Port
   https://github.com/makkaX2/DroneFlames-PC-Port/releases/tag/v0.33.5.41
+
+模组目录与说明
+  来源　　　　　PC 版内置目录与 makkaX2 / DroneFlames-Mods
+  https://github.com/makkaX2/DroneFlames-Mods/blob/main/catalog.json
+  目录所列作者　@good_boy_irl、@CryptoAngelazaz、@tokio_drifter、@witching1
+  各模组的具体署名以游戏内作者栏和原发布页为准。本补丁不包含模组本体。
 
 社区中文词库
   来源　　　　　zxw0627 / droneflames-web 的 payload.zip 中的 zh.po
@@ -22,6 +29,6 @@ PC 移植
   汉化适配与维护　YunShan_You（悠云山）
   https://github.com/Wizard-CY/DroneFlames-ZH-CN
 
-感谢原游戏团队、PC 移植社区和中文译文贡献者。
+感谢原游戏团队、PC 移植社区、模组作者和中文译文贡献者。
 本补丁由社区独立维护，与原游戏和移植团队没有官方隶属关系。
 游戏、上游代码及已有译文的权利归各自权利人所有。
