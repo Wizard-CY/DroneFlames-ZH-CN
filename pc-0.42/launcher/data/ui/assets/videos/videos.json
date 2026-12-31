@@ -1,0 +1,82 @@
+[
+ {
+  "id": "strike_drones",
+  "title": "无人机与侦察",
+  "section": "УДАРЫ",
+  "subtitle": "发射无人机、规划绕行航线与侦察目标",
+  "featured": true,
+  "video": "assets/videos/strike_drones.mp4",
+  "poster": "assets/videos/strike_drones.jpg",
+  "size_kb": 357
+ },
+ {
+  "id": "strike_missiles",
+  "title": "导弹与“雷霆”战术导弹系统",
+  "section": "УДАРЫ",
+  "subtitle": "导弹生产、弹道导弹打击与齐射",
+  "featured": true,
+  "video": "assets/videos/strike_missiles.mp4",
+  "poster": "assets/videos/strike_missiles.jpg",
+  "size_kb": 331
+ },
+ {
+  "id": "strike_air",
+  "title": "航空作战与制导航弹",
+  "section": "УДАРЫ",
+  "subtitle": "攻击机、机场与制导航弹",
+  "featured": true,
+  "video": "assets/videos/strike_air.mp4",
+  "poster": "assets/videos/strike_air.jpg",
+  "size_kb": 267
+ },
+ {
+  "id": "strike_nuke",
+  "title": "核导弹发射井",
+  "section": "УДАРЫ",
+  "subtitle": "战备、反击与核威慑",
+  "featured": true,
+  "video": "assets/videos/strike_nuke.mp4",
+  "poster": "assets/videos/strike_nuke.jpg",
+  "size_kb": 901
+ },
+ {
+  "id": "ad_who",
+  "title": "多层防空",
+  "section": "ПВО",
+  "subtitle": "防空导弹系统、截击机、电子战与城市防御",
+  "featured": false,
+  "video": "assets/videos/ad_who.mp4",
+  "poster": "assets/videos/ad_who.jpg",
+  "size_kb": 478
+ },
+ {
+  "id": "navy_basics",
+  "title": "舰队、造船厂与护航",
+  "section": "ФЛОТ",
+  "subtitle": "轻型护卫舰、护卫舰、巡洋舰与反舰导弹",
+  "featured": false,
+  "video": "assets/videos/navy_basics.mp4",
+  "poster": "assets/videos/navy_basics.jpg",
+  "size_kb": 337
+ },
+ {
+  "id": "army_orders",
+  "title": "指令与战线",
+  "section": "АРМИЯ",
+  "subtitle": "进攻、坚守阵地与铁路调兵",
+  "featured": false,
+  "video": "assets/videos/army_orders.mp4",
+  "poster": "assets/videos/army_orders.jpg",
+  "size_kb": 342
+ },
+ {
+  "id": "game_seasons",
+  "title": "四季更替",
+  "section": "МИР",
+  "subtitle": "战略地图上的夏季、秋季与冬季",
+  "featured": false,
+  "video": "assets/videos/game_seasons.mp4",
+  "poster": "assets/videos/game_seasons.jpg",
+  "size_kb": 914
+ }
+]

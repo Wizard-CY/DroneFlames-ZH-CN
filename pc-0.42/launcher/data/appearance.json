@@ -1,0 +1,1025 @@
+{
+ "mcp_element_overrides": {
+  "#btn-global-search>span[data-i18n]": {
+   "text": "搜索整个启动器…"
+  },
+  "#btn-open-studio>span[data-i18n]": {
+   "text": "自定义首页"
+  },
+  "#btn-open-auth": {
+   "text": "登录 / 注册"
+  },
+  "#btn-acc-stats": {
+   "text": "游戏统计"
+  },
+  "#btn-acc-logout": {
+   "text": "退出登录"
+  },
+  "button[data-tab=\"play\"]>.nav-text[data-i18n]": {
+   "text": "首页"
+  },
+  "button[data-tab=\"blog\"]>.nav-text[data-i18n]": {
+   "text": "博客"
+  },
+  "button[data-tab=\"versions\"]>.nav-text[data-i18n]": {
+   "text": "版本"
+  },
+  "button[data-tab=\"media\"]>.nav-text[data-i18n]": {
+   "text": "视频与截图"
+  },
+  "button[data-tab=\"changelog\"]>.nav-text[data-i18n]": {
+   "text": "更新日志"
+  },
+  "button[data-tab=\"notifications\"]>.nav-text[data-i18n]": {
+   "text": "通知"
+  },
+  "#studio-stage-3d>div:nth-of-type(1)>aside>div:nth-of-type(4)>div:nth-of-type(1)>span[data-i18n]": {
+   "text": "已安装"
+  },
+  "#btn-hours-stats>span[data-i18n]": {
+   "text": "游戏时长"
+  },
+  "#studio-stage-3d>div:nth-of-type(1)>aside>div:nth-of-type(4)>div:nth-of-type(2)>span[data-i18n]": {
+   "text": "可用空间"
+  },
+  "#btn-open-saves": {
+   "text": "存档目录"
+  },
+  "#btn-open-versions-dir": {
+   "text": "版本目录"
+  },
+  "#btn-lu-details": {
+   "text": "查看详情"
+  },
+  "#telemetry-bar>div>div:nth-of-type(1)>strong[data-i18n]": {
+   "text": "使用情况统计"
+  },
+  "#telemetry-bar>div>div:nth-of-type(1)>span[data-i18n]": {
+   "text": "是否允许收集功能使用情况和界面布局统计？编辑器诊断信息不包含你的文件或代码。"
+  },
+  "#btn-tel-decline": {
+   "text": "否"
+  },
+  "#btn-tel-accept": {
+   "text": "是"
+  },
+  "#telemetry-bar>details>summary[data-i18n]": {
+   "text": "了解收集哪些数据"
+  },
+  "#telemetry-bar>details>div>p:nth-of-type(1)[data-i18n]": {
+   "text": "经你同意，启动器会使用随机生成的安装标识以去标识化形式发送汇总的技术及产品统计信息，仅用于分析功能使用情况与提高稳定性。"
+  },
+  "#telemetry-bar>details>div>ul>li:nth-of-type(1)>strong[data-i18n]": {
+   "text": "技术信息"
+  },
+  "#telemetry-bar>details>div>ul>li:nth-of-type(1)>span[data-i18n]": {
+   "text": "启动器版本、选中和已安装的游戏版本、操作系统架构。"
+  },
+  "#telemetry-bar>details>div>ul>li:nth-of-type(2)>strong[data-i18n]": {
+   "text": "界面使用情况"
+  },
+  "#telemetry-bar>details>div>ul>li:nth-of-type(2)>span[data-i18n]": {
+   "text": "各栏目、筛选器、媒体库、博客和首页编辑器的使用频率。"
+  },
+  "#telemetry-bar>details>div>ul>li:nth-of-type(3)>strong[data-i18n]": {
+   "text": "配置参数"
+  },
+  "#telemetry-bar>details>div>ul>li:nth-of-type(3)>span[data-i18n]": {
+   "text": "小组件布局、页头尺寸、选中横幅及音频和同步状态的概要信息。"
+  },
+  "#telemetry-bar>details>div>ul>li:nth-of-type(4)>strong[data-i18n]": {
+   "text": "操作诊断"
+  },
+  "#telemetry-bar>details>div>ul>li:nth-of-type(4)>span[data-i18n]": {
+   "text": "游戏版本的启动、安装、更新与移除记录。"
+  },
+  "#telemetry-bar>details>div>p:nth-of-type(2)[data-i18n]": {
+   "text": "统计数据不包含个人资料、账号、本地文件或存档。拒绝不会影响启动器的功能，随时可以在设置中更改选择。"
+  },
+  "#home-editor-bar>div>div:nth-of-type(1)>span:nth-of-type(1)[data-i18n]": {
+   "text": "编辑器"
+  },
+  "#btn-he-add-menu": {
+   "text": "＋ 添加 ▾"
+  },
+  "#btn-hc-pull>strong[data-i18n]": {
+   "text": "↓ 从云端下载"
+  },
+  "#btn-hc-pull>span[data-i18n]": {
+   "text": "读取保存的界面"
+  },
+  "#btn-hc-push>strong[data-i18n]": {
+   "text": "↑ 上传至云端"
+  },
+  "#btn-hc-push>span[data-i18n]": {
+   "text": "在所有设备上使用"
+  },
+  "#he-options-drawer>label:nth-of-type(1)>span[data-i18n]": {
+   "text": "自动同步"
+  },
+  "#btn-hc-reset>strong[data-i18n]": {
+   "text": "重置界面"
+  },
+  "#btn-hc-reset>span[data-i18n]": {
+   "text": "恢复默认布局"
+  },
+  "#btn-hc-cancel": {
+   "text": "取消"
+  },
+  "#btn-hc-save": {
+   "text": "完成"
+  },
+  "#btn-cover-show": {
+   "text": "＋ 显示页眉"
+  },
+  "#btn-customize-home-compact": {
+   "text": "自定义首页"
+  },
+  "#btn-customize-home": {
+   "text": "自定义首页"
+  },
+  "#btn-cycle-banner>span:nth-of-type(1)[data-i18n]": {
+   "text": "背景"
+  },
+  "#btn-go-versions": {
+   "text": "选择其他版本"
+  },
+  "#btn-see-all-media": {
+   "text": "打开媒体库"
+  },
+  "#btn-hero-video-expand": {
+   "text": "放大"
+  },
+  "#btn-w-open-stats": {
+   "text": "查看档案 →"
+  },
+  "#btn-w-open-blog": {
+   "text": "全部文章 →"
+  },
+  "#btn-w-open-versions": {
+   "text": "所有版本 →"
+  },
+  "#btn-w-customize-2": {
+   "text": "编辑器"
+  },
+  "#home-hidden-shelf>div:nth-of-type(1)>span:nth-of-type(1)[data-i18n]": {
+   "text": "可添加的隐藏小组件"
+  },
+  "#home-hidden-shelf>div:nth-of-type(1)>span:nth-of-type(2)[data-i18n]": {
+   "text": "点击“＋ 添加”或把卡片拖到首页"
+  },
+  "#tab-blog>div>div:nth-of-type(1)>span[data-i18n]": {
+   "text": "博客与频道动态"
+  },
+  "#btn-blog-refresh": {
+   "text": "更新"
+  },
+  "#blog-filters>button:nth-of-type(1)[data-i18n]": {
+   "text": "全部"
+  },
+  "#blog-filters>button:nth-of-type(2)[data-i18n]": {
+   "text": "置顶内容"
+  },
+  "#blog-filters>button:nth-of-type(3)[data-i18n]": {
+   "text": "带图片"
+  },
+  "#tester-versions-toggle-wrap>span[data-i18n]": {
+   "text": "显示测试版"
+  },
+  "#btn-versions-refresh": {
+   "text": "更新"
+  },
+  "#btn-versions-folder": {
+   "text": "版本目录"
+  },
+  "button[data-filter=\"all\"][data-i18n]": {
+   "text": "全部"
+  },
+  "button[data-filter=\"installed\"][data-i18n]": {
+   "text": "已安装"
+  },
+  "button[data-filter=\"stable\"][data-i18n]": {
+   "text": "正式版"
+  },
+  "#tab-media>div>div:nth-of-type(1)>span[data-i18n]": {
+   "text": "游戏视频"
+  },
+  "#media-filters>button:nth-of-type(1)[data-i18n]": {
+   "text": "全部"
+  },
+  "#media-filters>button:nth-of-type(2)[data-i18n]": {
+   "text": "打击"
+  },
+  "#media-filters>button:nth-of-type(3)[data-i18n]": {
+   "text": "防空"
+  },
+  "#media-filters>button:nth-of-type(4)[data-i18n]": {
+   "text": "海军"
+  },
+  "#media-filters>button:nth-of-type(5)[data-i18n]": {
+   "text": "陆军"
+  },
+  "#media-filters>button:nth-of-type(6)[data-i18n]": {
+   "text": "世界"
+  },
+  "#tab-media>div>div:nth-of-type(3)>span[data-i18n]": {
+   "text": "游戏横幅与自选视频（首页背景）"
+  },
+  "#custom-bg-video-toggle-wrap>button:nth-of-type(1)[data-i18n]": {
+   "text": "有视频"
+  },
+  "#custom-bg-video-toggle-wrap>button:nth-of-type(2)[data-i18n]": {
+   "text": "无视频"
+  },
+  "#btn-clear-custom-bg-video": {
+   "text": "重置视频"
+  },
+  "#btn-pick-custom-bg-video": {
+   "text": "添加自选视频"
+  },
+  "#tab-changelog>div>div:nth-of-type(1)>span:nth-of-type(1)[data-i18n]": {
+   "text": "Drone Flames PC 更新历史"
+  },
+  "#tab-notifications>div>div:nth-of-type(1)>div:nth-of-type(1)>span[data-i18n]": {
+   "text": "通知中心"
+  },
+  "#btn-notif-tab-readall": {
+   "text": "全部标为已读"
+  },
+  "#btn-notif-tab-clear": {
+   "text": "清空"
+  },
+  "#notif-popover>div:nth-of-type(1)>span[data-i18n]": {
+   "text": "通知"
+  },
+  "#btn-notif-pop-readall": {
+   "text": "全部标为已读"
+  },
+  "#btn-notif-pop-clear": {
+   "text": "清空"
+  },
+  "#btn-slim-search": {
+   "text": "搜索（Ctrl+K）"
+  },
+  "#btn-slim-studio": {
+   "text": "自定义首页"
+  },
+  "#version-popover>div:nth-of-type(1)>span[data-i18n]": {
+   "text": "选择版本"
+  },
+  "#btn-popover-all": {
+   "text": "所有版本"
+  },
+  "#btn-studio-edge-toggle>span[data-i18n]": {
+   "text": "工作室"
+  },
+  "button[data-st-preset=\"original\"]>span:nth-of-type(2)[data-i18n]": {
+   "text": "原版"
+  },
+  "button[data-st-preset=\"command\"]>span:nth-of-type(2)[data-i18n]": {
+   "text": "指挥部"
+  },
+  "button[data-st-preset=\"radar\"]>span:nth-of-type(2)[data-i18n]": {
+   "text": "雷达"
+  },
+  "button[data-st-preset=\"thermal\"]>span:nth-of-type(2)[data-i18n]": {
+   "text": "热成像"
+  },
+  "button[data-st-preset=\"frost\"]>span:nth-of-type(2)[data-i18n]": {
+   "text": "玻璃"
+  },
+  "button[data-st-preset=\"minimal\"]>span:nth-of-type(2)[data-i18n]": {
+   "text": "迷你"
+  },
+  "button[data-st-skin=\"olive\"]>span:nth-of-type(2)[data-i18n]": {
+   "text": "橄榄绿"
+  },
+  "button[data-st-skin=\"stealth\"]>span:nth-of-type(2)[data-i18n]": {
+   "text": "雷达"
+  },
+  "button[data-st-skin=\"thermal\"]>span:nth-of-type(2)[data-i18n]": {
+   "text": "热成像"
+  },
+  "button[data-st-skin=\"frost\"]>span:nth-of-type(2)[data-i18n]": {
+   "text": "玻璃"
+  },
+  "button[data-st-accent=\"theme\"][data-i18n]": {
+   "text": "自动"
+  },
+  "button[data-st-corners=\"sharp\"][data-i18n]": {
+   "text": "直角"
+  },
+  "button[data-st-corners=\"crisp\"][data-i18n]": {
+   "text": "小圆角"
+  },
+  "button[data-st-corners=\"soft\"][data-i18n]": {
+   "text": "大圆角"
+  },
+  "button[data-st-density=\"compact\"][data-i18n]": {
+   "text": "紧凑"
+  },
+  "button[data-st-density=\"normal\"][data-i18n]": {
+   "text": "标准"
+  },
+  "button[data-st-density=\"spacious\"][data-i18n]": {
+   "text": "宽松"
+  },
+  "#studio-navpos-grid>button:nth-of-type(1)[data-i18n]": {
+   "text": "左侧"
+  },
+  "#studio-navpos-grid>button:nth-of-type(2)[data-i18n]": {
+   "text": "窄栏"
+  },
+  "#studio-navpos-grid>button:nth-of-type(3)[data-i18n]": {
+   "text": "右侧"
+  },
+  "#studio-navpos-grid>button:nth-of-type(4)[data-i18n]": {
+   "text": "顶部"
+  },
+  "#studio-navpos-grid>button:nth-of-type(5)[data-i18n]": {
+   "text": "底部"
+  },
+  "#studio-launchpos-grid>button:nth-of-type(1)[data-i18n]": {
+   "text": "底部"
+  },
+  "#studio-launchpos-grid>button:nth-of-type(2)[data-i18n]": {
+   "text": "封面上"
+  },
+  "#studio-launchpos-grid>button:nth-of-type(3)[data-i18n]": {
+   "text": "悬浮"
+  },
+  "button[data-st-cover=\"hidden\"][data-i18n]": {
+   "text": "已隐藏"
+  },
+  "button[data-st-cover=\"compact\"][data-i18n]": {
+   "text": "低"
+  },
+  "button[data-st-cover=\"standard\"][data-i18n]": {
+   "text": "中"
+  },
+  "button[data-st-cover=\"tall\"][data-i18n]": {
+   "text": "高"
+  },
+  "#btn-st-upload-cover": {
+   "text": "自选图片"
+  },
+  "#btn-st-reset-cover": {
+   "text": "重置背景"
+  },
+  "#st-mcp-copy-prompt": {
+   "text": "复制提示词"
+  },
+  "#st-mcp-copy-endpoint": {
+   "text": "复制"
+  },
+  "#st-mcp-copy-token": {
+   "text": "复制"
+  },
+  "#st-mcp-demo-cursor": {
+   "text": "测试光标"
+  },
+  "#st-mcp-regen-token": {
+   "text": "新建令牌"
+  },
+  "#btn-studio-export": {
+   "text": "导出"
+  },
+  "#btn-studio-import": {
+   "text": "导入"
+  },
+  "#btn-studio-foot-reset": {
+   "text": "重置"
+  },
+  "#btn-studio-foot-save": {
+   "text": "完成"
+  },
+  "#cmd-title": {
+   "text": "全局搜索"
+  },
+  "#cmd-scopes>button:nth-of-type(1)[data-i18n]": {
+   "text": "全部"
+  },
+  "#cmd-scopes>button:nth-of-type(2)[data-i18n]": {
+   "text": "版本"
+  },
+  "#cmd-scopes>button:nth-of-type(3)[data-i18n]": {
+   "text": "更新日志"
+  },
+  "#cmd-scopes>button:nth-of-type(4)[data-i18n]": {
+   "text": "博客"
+  },
+  "#cmd-scopes>button:nth-of-type(5)[data-i18n]": {
+   "text": "媒体"
+  },
+  "#cmd-scopes>button:nth-of-type(6)[data-i18n]": {
+   "text": "设置"
+  },
+  "#cmd-scopes>button:nth-of-type(7)[data-i18n]": {
+   "text": "外观"
+  },
+  "#cmd-scopes>button:nth-of-type(8)[data-i18n]": {
+   "text": "命令列表"
+  },
+  "#cmd-dialog>div:nth-of-type(4)>span:nth-of-type(1)[data-i18n]": {
+   "text": "↑↓ 选择 · Enter 打开 · Esc 关闭"
+  },
+  "#auth-title": {
+   "text": "Drone Flames 账号"
+  },
+  "#auth-mode-tabs>button:nth-of-type(1)[data-i18n]": {
+   "text": "登录"
+  },
+  "#auth-mode-tabs>button:nth-of-type(2)[data-i18n]": {
+   "text": "注册"
+  },
+  "#auth-form>div:nth-of-type(1)>div:nth-of-type(2)>label[data-i18n]": {
+   "text": "账号名"
+  },
+  "#auth-form>div:nth-of-type(1)>div:nth-of-type(3)>label[data-i18n]": {
+   "text": "密码"
+  },
+  "#auth-form>div:nth-of-type(2)>button:nth-of-type(1)[data-i18n]": {
+   "text": "取消"
+  },
+  "#crossplay-rename-wrap>label[data-i18n]": {
+   "text": "新昵称"
+  },
+  "#btn-crossplay-offline": {
+   "text": "离线游玩"
+  },
+  "#btn-crossplay-retry": {
+   "text": "重试"
+  },
+  "#btn-crossplay-login": {
+   "text": "登录并联机"
+  },
+  "#btn-crossplay-rename": {
+   "text": "更换昵称后开始游戏"
+  },
+  "#stats-title": {
+   "text": "统计与对局历史"
+  },
+  "#stats-dialog>div:nth-of-type(2)>div:nth-of-type(3)>div:nth-of-type(1)>span:nth-of-type(1)[data-i18n]": {
+   "text": "近 14 天动态"
+  },
+  "#stats-dialog>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(1)>div:nth-of-type(1)>span[data-i18n]": {
+   "text": "按星期"
+  },
+  "#stats-dialog>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>div:nth-of-type(1)>span[data-i18n]": {
+   "text": "按时段"
+  },
+  "#stats-dialog>div:nth-of-type(2)>div:nth-of-type(5)>div:nth-of-type(1)>span:nth-of-type(1)[data-i18n]": {
+   "text": "持续时间最长的比赛与对局"
+  },
+  "#btn-stats-refresh": {
+   "text": "更新"
+  },
+  "#stats-dialog>div:nth-of-type(3)>button:nth-of-type(2)[data-i18n]": {
+   "text": "完成"
+  },
+  "#settings-title": {
+   "text": "启动器设置"
+  },
+  "#settings-dialog>div:nth-of-type(2)>div:nth-of-type(1)>label[data-i18n]": {
+   "text": "游戏版本安装目录"
+  },
+  "#set-open-root": {
+   "text": "打开"
+  },
+  "#settings-dialog>div:nth-of-type(2)>div:nth-of-type(1)>p[data-i18n]": {
+   "text": "每个版本单独存放在一个子目录中。"
+  },
+  "#settings-dialog>div:nth-of-type(2)>div:nth-of-type(2)>label:nth-of-type(1)>div>strong[data-i18n]": {
+   "text": "安装后立即启动游戏"
+  },
+  "#settings-dialog>div:nth-of-type(2)>div:nth-of-type(2)>label:nth-of-type(1)>div>span[data-i18n]": {
+   "text": "下载并解压后自动启动"
+  },
+  "#settings-dialog>div:nth-of-type(2)>div:nth-of-type(2)>label:nth-of-type(2)>div>strong[data-i18n]": {
+   "text": "游戏启动时最小化启动器"
+  },
+  "#settings-dialog>div:nth-of-type(2)>div:nth-of-type(2)>label:nth-of-type(2)>div>span[data-i18n]": {
+   "text": "对局期间隐藏窗口"
+  },
+  "#macos-theme-block>div:nth-of-type(1)>span:nth-of-type(1)[data-i18n]": {
+   "text": "macOS 界面风格"
+  },
+  "#settings-dialog>div:nth-of-type(2)>div:nth-of-type(2)>label:nth-of-type(3)>div>span[data-i18n]": {
+   "text": "默认关闭以节省磁盘空间"
+  },
+  "#settings-dialog>div:nth-of-type(2)>div:nth-of-type(2)>label:nth-of-type(4)>div>strong[data-i18n]": {
+   "text": "更新后删除旧版本"
+  },
+  "#settings-dialog>div:nth-of-type(2)>div:nth-of-type(2)>label:nth-of-type(4)>div>span[data-i18n]": {
+   "text": "安装新版本后自动清理旧版本文件。保留你的存档和游戏设置。"
+  },
+  "#settings-dialog>div:nth-of-type(2)>div:nth-of-type(2)>label:nth-of-type(5)>div>strong[data-i18n]": {
+   "text": "关闭时最小化到系统托盘"
+  },
+  "#settings-dialog>div:nth-of-type(2)>div:nth-of-type(2)>label:nth-of-type(5)>div>span[data-i18n]": {
+   "text": "关闭窗口后启动器仍在后台运行，继续接收 Windows 通知并检查更新。"
+  },
+  "#settings-dialog>div:nth-of-type(2)>div:nth-of-type(2)>label:nth-of-type(6)>div>strong[data-i18n]": {
+   "text": "在系统托盘中自动更新启动器"
+  },
+  "#settings-dialog>div:nth-of-type(2)>div:nth-of-type(2)>label:nth-of-type(6)>div>span[data-i18n]": {
+   "text": "启动器最小化到托盘时会在后台安装可选更新。窗口打开时会显示带更新按钮的横幅。"
+  },
+  "#settings-dialog>div:nth-of-type(2)>div:nth-of-type(2)>label:nth-of-type(7)>div>strong[data-i18n]": {
+   "text": "随 Windows 在后台启动"
+  },
+  "#settings-dialog>div:nth-of-type(2)>div:nth-of-type(2)>label:nth-of-type(7)>div>span[data-i18n]": {
+   "text": "为当前用户设置开机自动在托盘中启动（HKCU Run）"
+  },
+  "#settings-dialog>div:nth-of-type(2)>div:nth-of-type(2)>label:nth-of-type(8)>div>strong[data-i18n]": {
+   "text": "Windows 系统通知"
+  },
+  "#settings-dialog>div:nth-of-type(2)>div:nth-of-type(2)>label:nth-of-type(8)>div>span[data-i18n]": {
+   "text": "通过 Windows 通知中心接收更新和服务器消息"
+  },
+  "#settings-dialog>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>div>strong[data-i18n]": {
+   "text": "首页与小组件"
+  },
+  "#settings-dialog>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>div>span[data-i18n]": {
+   "text": "模块排序、网格、页头尺寸、预设与云同步"
+  },
+  "#btn-settings-open-home-customizer": {
+   "text": "自定义"
+  },
+  "#settings-mcp-card>div:nth-of-type(2)>div[data-i18n]": {
+   "text": "启用 MCP 后，可复制以下提示词并发给 AI 助手。"
+  },
+  "#set-mcp-copy-prompt": {
+   "text": "复制助手提示词"
+  },
+  "#settings-mcp-card>details>summary[data-i18n]": {
+   "text": "高级 · 端口、令牌、JSON、光标、重置改动"
+  },
+  "#settings-mcp-card>details>div>label:nth-of-type(1)>div>strong[data-i18n]": {
+   "text": "要求提供 Bearer 令牌"
+  },
+  "#settings-mcp-card>details>div>label:nth-of-type(1)>div>span[data-i18n]": {
+   "text": "保护本机 127.0.0.1 API"
+  },
+  "#settings-mcp-card>details>div>label:nth-of-type(2)>div>strong[data-i18n]": {
+   "text": "助手光标"
+  },
+  "#settings-mcp-card>details>div>label:nth-of-type(2)>div>span[data-i18n]": {
+   "text": "助手操作时显示独立光标"
+  },
+  "#settings-mcp-card>details>div>div:nth-of-type(1)>div:nth-of-type(1)>label[data-i18n]": {
+   "text": "光标标签（留空时显示助手的模型名称）"
+  },
+  "#settings-mcp-card>details>div>div:nth-of-type(1)>div:nth-of-type(2)>label[data-i18n]": {
+   "text": "端口"
+  },
+  "#settings-mcp-card>details>div>div:nth-of-type(2)>div>label[data-i18n]": {
+   "text": "智能体光标速度"
+  },
+  "#set-mcp-copy-endpoint": {
+   "text": "复制"
+  },
+  "#set-mcp-copy-token": {
+   "text": "复制"
+  },
+  "#set-mcp-demo-cursor": {
+   "text": "测试光标"
+  },
+  "#settings-dialog>div:nth-of-type(2)>div:nth-of-type(2)>label:nth-of-type(9)>div>strong[data-i18n]": {
+   "text": "界面音效"
+  },
+  "#settings-dialog>div:nth-of-type(2)>div:nth-of-type(2)>label:nth-of-type(9)>div>span[data-i18n]": {
+   "text": "DroneFlames 原版点击音效"
+  },
+  "#settings-dialog>div:nth-of-type(2)>div:nth-of-type(2)>label:nth-of-type(10)>div>strong[data-i18n]": {
+   "text": "主菜单音乐"
+  },
+  "#settings-dialog>div:nth-of-type(2)>div:nth-of-type(2)>label:nth-of-type(10)>div>span[data-i18n]": {
+   "text": "游戏菜单音乐（menu.mp3）"
+  },
+  "#settings-dialog>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(4)>div>label[data-i18n]": {
+   "text": "音乐音量"
+  },
+  "#secret-music-block>div:nth-of-type(1)>span:nth-of-type(1)[data-i18n]": {
+   "text": "启动器背景音乐"
+  },
+  "#secret-music-block>div:nth-of-type(1)>span:nth-of-type(2)[data-i18n]": {
+   "text": "隐藏内容"
+  },
+  "#secret-track-tabs>button:nth-of-type(1)[data-i18n]": {
+   "text": "原版游戏"
+  },
+  "#secret-track-tabs>button:nth-of-type(2)[data-i18n]": {
+   "text": "隐藏曲目"
+  },
+  "#secret-music-block>p[data-i18n]": {
+   "text": "重启启动器后重置。"
+  },
+  "#settings-dialog>div:nth-of-type(2)>div:nth-of-type(3)>div:nth-of-type(1)>span[data-i18n]": {
+   "text": "存档"
+  },
+  "#settings-dialog>div:nth-of-type(2)>div:nth-of-type(3)>div:nth-of-type(2)>span[data-i18n]": {
+   "text": "磁盘可用空间"
+  },
+  "#settings-dialog>div:nth-of-type(2)>div:nth-of-type(3)>div:nth-of-type(3)>span[data-i18n]": {
+   "text": "关于启动器"
+  },
+  "#settings-dialog>div:nth-of-type(3)>label[data-i18n]": {
+   "text": "基础语言"
+  },
+  "#settings-dialog>div:nth-of-type(3)>button:nth-of-type(1)[data-i18n]": {
+   "text": "取消"
+  },
+  "#btn-save-settings": {
+   "text": "保存"
+  },
+  "#launcher-update-dialog>div:nth-of-type(3)>button:nth-of-type(1)[data-i18n]": {
+   "text": "稍后"
+  },
+  "#btn-lb-open-url": {
+   "text": "查看原始文件"
+  },
+  "#confirm-dialog>form>button:nth-of-type(1)[data-i18n]": {
+   "text": "取消"
+  },
+  "#confirm-dialog>form>button:nth-of-type(2)[data-i18n]": {
+   "text": "删除"
+  },
+  "#titlebar-brand": {
+   "text": "DroneFlames 启动器"
+  },
+  ".version-row:has([data-id=\"crossplay-0.42.13.11-testers\"]) .vrow-note": {
+   "text": "修复了 Windows 版反复崩溃、游戏退出异常和联机对局报告发送失败的问题。"
+  },
+  ".timeline-card:has([data-jump-version=\"crossplay-0.42.13.11-testers\"])>.briefing-lead": {
+   "text": "修复了 Windows 版反复崩溃、游戏退出异常和联机对局报告发送失败的问题。"
+  },
+  ".timeline-card:has([data-jump-version=\"crossplay-0.42.13.11-testers\"])>ul.df-list>li:nth-child(1)": {
+   "text": "修复 Godot 队列溢出导致 Windows 版反复崩溃的问题。"
+  },
+  ".timeline-card:has([data-jump-version=\"crossplay-0.42.13.11-testers\"])>ul.df-list>li:nth-child(2)": {
+   "text": "修复游戏退出异常。"
+  },
+  ".timeline-card:has([data-jump-version=\"crossplay-0.42.13.11-testers\"])>ul.df-list>li:nth-child(3)": {
+   "text": "恢复联机对局报告的发送。"
+  },
+  ".version-row:has([data-id=\"0.42.12.3\"]) .vrow-note": {
+   "text": "Windows、Linux 和 Android 升级至 0.42.12，修复渲染、多线程和联机界面问题，改善稳定性。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.42.12.3\"])>.briefing-lead": {
+   "text": "Windows、Linux 和 Android 升级至 0.42.12，修复渲染、多线程和联机界面问题，改善稳定性。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.42.12.3\"]) h3": {
+   "text": "v0.42.12.3 · 基于 0.42.12 的大型更新"
+  },
+  ".timeline-card:has([data-jump-version=\"0.42.12.3\"])>ul.df-list>li:nth-child(1)": {
+   "text": "完整移植 0.42.12 的新内容、资源、美术素材与玩法。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.42.12.3\"])>ul.df-list>li:nth-child(2)": {
+   "text": "修复大型地图上建筑和树木在深度排序时消失的问题，更正对象 ID 掩码。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.42.12.3\"])>ul.df-list>li:nth-child(3)": {
+   "text": "修复新版多人游戏界面重复显示局域网和互联网标签的问题。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.42.12.3\"])>ul.df-list>li:nth-child(4)": {
+   "text": "可使用 DF-Pulse 从 0.41.98、0.41.98.1 或 0.42.12.2 快速增量更新至 0.42.12.3。"
+  },
+  ".version-row:has([data-id=\"0.41.80.1\"]) .vrow-note": {
+   "text": "新闻、评论和媒体频道新增英文显示。恢复所有平台的媒体索引和词典。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.80.1\"])>.briefing-lead": {
+   "text": "新闻、评论和媒体频道新增英文显示。恢复所有平台的媒体索引和词典。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.80.1\"])>ul.df-list>li:nth-child(1)": {
+   "text": "选择英语后，新闻、评论和媒体频道会显示英文。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.80.1\"])>ul.df-list>li:nth-child(2)": {
+   "text": "全部五个版本均已提供英文词典。"
+  },
+  ".version-row:has([data-id=\"0.41.71.5\"]) .vrow-note": {
+   "text": "采用 Godot 4.7.2 引擎，集成原生接口和 WebRTC。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.71.5\"])>.briefing-lead": {
+   "text": "采用 Godot 4.7.2 引擎，集成原生接口和 WebRTC。"
+  },
+  ".version-row:has([data-id=\"0.41.71.4\"]) .vrow-note": {
+   "text": "采用 Godot 4.7.2 引擎，集成原生接口和 WebRTC。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.71.4\"])>.briefing-lead": {
+   "text": "采用 Godot 4.7.2 引擎，集成原生接口和 WebRTC。"
+  },
+  ".version-row:has([data-id=\"0.41.31.1\"]) .vrow-note": {
+   "text": "紧急修复 Windows 和 Linux 版 0.41.31 中的启动限制，恢复多人游戏、个人资料、登录与创意工坊。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.31.1\"])>.briefing-lead": {
+   "text": "紧急修复 Windows 和 Linux 版 0.41.31 中的启动限制，恢复多人游戏、个人资料、登录与创意工坊。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.31.1\"]) h3": {
+   "text": "v0.41.31.1 · 恢复电脑版多人游戏、个人资料与创意工坊"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.31.1\"])>ul.df-list>li:nth-child(1)": {
+   "text": "修复 0.41.31 的启动限制，Windows 和 Linux 用户可以正常使用多人游戏、个人资料和创意工坊。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.31.1\"])>ul.df-list>li:nth-child(2)": {
+   "text": "恢复“在线”标签页、电脑版账号的注册与登录，以及在工坊发布模组的功能。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.31.1\"])>ul.df-list>li:nth-child(3)": {
+   "text": "Android 版 0.41.31 未受影响，无需重装。"
+  },
+  ".version-row:has([data-id=\"0.41.31\"]) .vrow-note": {
+   "text": "升级至官方 0.41.31，整合前八轮帧率优化，新增 120 FPS 模式、动态人口、空袭警报、装备皮肤、战争统计和存档云同步，并改进创意工坊。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.31\"])>.briefing-lead": {
+   "text": "升级至官方 0.41.31，整合前八轮帧率优化，新增 120 FPS 模式、动态人口、空袭警报、装备皮肤、战争统计和存档云同步，并改进创意工坊。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.31\"]) h3": {
+   "text": "v0.41.31 · 玩法大更新、120 FPS、皮肤和创意工坊"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.31\"])>ul.df-list>li:nth-child(1)": {
+   "text": "同步官方 0.41.31，新增动态人口、民用交通、黄红两级空袭警报、装备皮肤和更详细的战争统计，更新超过 4,700 张精灵图。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.31\"])>ul.df-list>li:nth-child(2)": {
+   "text": "整合全部八轮原生 AOT 帧率优化，保留原有画质，新增 120 FPS 模式。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.31\"])>ul.df-list>li:nth-child(3)": {
+   "text": "修复虚拟机跳转表故障和像素旗帜被重置的问题，提升启动稳定性和服务器同步可靠性。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.31\"])>ul.df-list>li:nth-child(4)": {
+   "text": "支持在不同设备之间备份云存档。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.31\"])>ul.df-list>li:nth-child(5)": {
+   "text": "创意工坊新增下载计数、赞踩和快速审核。"
+  },
+  ".version-row:has([data-id=\"0.41.15.4\"]) .vrow-note": {
+   "text": "恢复原版旗帜编辑器，支持实时预览和键鼠操作。允许使用真实城市名，修复更新弹窗和服务器问题，并在联机列表加入刷新按钮。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.15.4\"])>.briefing-lead": {
+   "text": "恢复原版旗帜编辑器，支持实时预览和键鼠操作。允许使用真实城市名，修复更新弹窗和服务器问题，并在联机列表加入刷新按钮。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.15.4\"]) h3": {
+   "text": "v0.41.15.4 · 旗帜编辑器、真实城市与联机修复"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.15.4\"])>ul.df-list>li:nth-child(1)": {
+   "text": "恢复原版旗帜编辑器，支持实时预览、全部 16 色和 128 套预设。右键擦除、Alt 加左键取色，支持 Ctrl+Z、Ctrl+Y、1–5 和 Esc。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.15.4\"])>ul.df-list>li:nth-child(2)": {
+   "text": "允许直接使用莫斯科、柏林、伦敦、俄罗斯等真实城名和国名。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.15.4\"])>ul.df-list>li:nth-child(3)": {
+   "text": "修复“稍后安装”按钮，更新提示不再每 30 秒弹出。可从设置中手动检查更新，按 Esc 关闭弹窗。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.15.4\"])>ul.df-list>li:nth-child(4)": {
+   "text": "电脑版的在线和局域网服务器列表均新增“刷新”按钮。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.15.4\"])>ul.df-list>li:nth-child(5)": {
+   "text": "修复 1920×1080 和 1280×1024 下窗口越界、底栏位置及玩家进入大厅时的提示音问题。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.15.4\"])>ul.df-list>li:nth-child(6)": {
+   "text": "修复服务器端修改昵称的 404 错误和房间聊天的 HTTP 403 错误。"
+  },
+  ".version-row:has([data-id=\"0.41.15.3\"]) .vrow-note": {
+   "text": "修复窗口超出屏幕和底栏初始位置错误，新增玩家加入大厅的提示音，重做旗帜编辑器。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.15.3\"])>.briefing-lead": {
+   "text": "修复窗口超出屏幕和底栏初始位置错误，新增玩家加入大厅的提示音，重做旗帜编辑器。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.15.3\"]) h3": {
+   "text": "v0.41.15.3 · 界面、旗帜编辑器与大厅提示音"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.15.3\"])>ul.df-list>li:nth-child(1)": {
+   "text": "修复 1920×1080 和 1280×1024 下窗口和建筑卡片超出屏幕的问题。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.15.3\"])>ul.df-list>li:nth-child(2)": {
+   "text": "底栏菜单默认固定在右侧，进入对局时不再遮挡视野。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.15.3\"])>ul.df-list>li:nth-child(3)": {
+   "text": "有人加入在线或局域网房间时播放提示音。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.15.3\"])>ul.df-list>li:nth-child(4)": {
+   "text": "重做旗帜编辑器，支持实时预览、16 色、24 种图案、30 种徽章和 24×16 像素绘图，可撤销与重做。在个人资料、大厅及新对局中均可保存。"
+  },
+  ".version-row:has([data-id=\"0.41.15.2\"]) .vrow-note": {
+   "text": "跨平台紧急修复，解决长时间对局（约 35 至 45 分钟）、拉近镜头查看空降和生成爆炸弹坑时的主要崩溃问题。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.15.2\"])>.briefing-lead": {
+   "text": "跨平台紧急修复，解决长时间对局（约 35 至 45 分钟）、拉近镜头查看空降和生成爆炸弹坑时的主要崩溃问题。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.15.2\"]) h3": {
+   "text": "v0.41.15.2 · 修复对局和空降时的崩溃"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.15.2\"])>ul.df-list>li:nth-child(1)": {
+   "text": "修复长时间对局、空降时拉近镜头和生成弹坑造成的主要崩溃，解决原生接口中的 34 处跳转错误和 5 处函数中断。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.15.2\"])>ul.df-list>li:nth-child(2)": {
+   "text": "Android 和 Linux 整合 0.41.15.1 的全部修复，解决内存与显存泄漏、战术导弹、集团军窗口、自动崩溃日志及模块槽位网格开关问题。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.15.2\"])>ul.df-list>li:nth-child(3)": {
+   "text": "改进电脑和移动平台的崩溃日志记录。"
+  },
+  ".version-row:has([data-id=\"0.41.12.7\"]) .vrow-note": {
+   "text": "改善 Windows 长时间对局的性能，完整保留原有着色器、特效与光照。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.12.7\"])>.briefing-lead": {
+   "text": "改善 Windows 长时间对局的性能，完整保留原有着色器、特效与光照。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.12.7\"]) h3": {
+   "text": "v0.41.12.7 · 大幅优化帧率"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.12.7\"])>ul.df-list>li:nth-child(1)": {
+   "text": "长时间对局的后期帧率最高可达原来的 2.9 倍，极高负载的后期场景可达 4 至 8 倍以上。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.12.7\"])>ul.df-list>li:nth-child(2)": {
+   "text": "后期模拟速度提升至原来的 2.2 至 2.3 倍，四倍速下也能流畅游玩。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.12.7\"])>ul.df-list>li:nth-child(3)": {
+   "text": "严重掉帧和微卡顿（p95）减少约三分之二，镜头和操作更加平滑。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.12.7\"])>ul.df-list>li:nth-child(4)": {
+   "text": "地图上有数千个对象、基地和单位时，对局持续一两个小时以上仍可保持稳定。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.12.7\"])>ul.df-list>li:nth-child(5)": {
+   "text": "保留原有画质，全部着色器、特效与光照继续启用。"
+  },
+  ".version-row:has([data-id=\"0.33.5.38-stable\"]) .vrow-note": {
+   "text": "经典开源分支 0.33.5 的最终稳定版。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.33.5.38-stable\"])>.briefing-lead": {
+   "text": "经典开源分支 0.33.5 的最终稳定版。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.33.5.38-stable\"])>ul.df-list>li:nth-child(1)": {
+   "text": "Drone Flames PC 经典开源分支的最后一个稳定版本。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.33.5.38-stable\"])>ul.df-list>li:nth-child(2)": {
+   "text": "尽量兼容 0.33.x 的旧本地存档。"
+  },
+  ".version-row:has([data-id=\"release-0.41.98-49-windows\"]) .vrow-note": {
+   "text": "升级至 0.41.98。切换地图时释放更多内存，修复对局中关闭游戏导致的崩溃。"
+  },
+  ".timeline-card:has([data-jump-version=\"release-0.41.98-49-windows\"])>.briefing-lead": {
+   "text": "升级至 0.41.98。切换地图时释放更多内存，修复对局中关闭游戏导致的崩溃。"
+  },
+  ".timeline-card:has([data-jump-version=\"release-0.41.98-49-windows\"]) h3": {
+   "text": "v0.41.98 · Windows 版更新"
+  },
+  ".timeline-card:has([data-jump-version=\"release-0.41.98-49-windows\"])>ul.df-list>li:nth-child(1)": {
+   "text": "将 Windows 版更新至 0.41.98。"
+  },
+  ".timeline-card:has([data-jump-version=\"release-0.41.98-49-windows\"])>ul.df-list>li:nth-child(5)": {
+   "text": "将 Windows 版更新至 0.41.98。"
+  },
+  ".timeline-card:has([data-jump-version=\"release-0.41.98-49-windows\"])>ul.df-list>li:nth-child(2)": {
+   "text": "移植适用于本版的电脑端性能优化。"
+  },
+  ".timeline-card:has([data-jump-version=\"release-0.41.98-49-windows\"])>ul.df-list>li:nth-child(6)": {
+   "text": "移植适用于本版的电脑端性能优化。"
+  },
+  ".timeline-card:has([data-jump-version=\"release-0.41.98-49-windows\"])>ul.df-list>li:nth-child(3)": {
+   "text": "加载另一局后，减少上一局遗留在内存中的对象。"
+  },
+  ".timeline-card:has([data-jump-version=\"release-0.41.98-49-windows\"])>ul.df-list>li:nth-child(7)": {
+   "text": "加载另一局后，减少上一局遗留在内存中的对象。"
+  },
+  ".timeline-card:has([data-jump-version=\"release-0.41.98-49-windows\"])>ul.df-list>li:nth-child(4)": {
+   "text": "修复从对局退出至桌面时的崩溃。"
+  },
+  ".timeline-card:has([data-jump-version=\"release-0.41.98-49-windows\"])>ul.df-list>li:nth-child(8)": {
+   "text": "修复从对局退出至桌面时的崩溃。"
+  },
+  ".version-row:has([data-id=\"release-0.41.80-46-windows\"]) .vrow-note": {
+   "text": "升级至 0.41.80，移植电脑版的性能优化和稳定性修复。"
+  },
+  ".timeline-card:has([data-jump-version=\"release-0.41.80-46-windows\"])>.briefing-lead": {
+   "text": "升级至 0.41.80，移植电脑版的性能优化和稳定性修复。"
+  },
+  ".timeline-card:has([data-jump-version=\"release-0.41.80-46-windows\"])>ul.df-list>li:nth-child(1)": {
+   "text": "基础版本更新至 0.41.80，同步地图资源与着色器。"
+  },
+  ".timeline-card:has([data-jump-version=\"release-0.41.80-46-windows\"])>ul.df-list>li:nth-child(4)": {
+   "text": "基础版本更新至 0.41.80，同步地图资源与着色器。"
+  },
+  ".timeline-card:has([data-jump-version=\"release-0.41.80-46-windows\"])>ul.df-list>li:nth-child(2)": {
+   "text": "移植 0.41.71.1 至 0.41.71.5 的引擎优化和稳定性修复。"
+  },
+  ".timeline-card:has([data-jump-version=\"release-0.41.80-46-windows\"])>ul.df-list>li:nth-child(5)": {
+   "text": "移植 0.41.71.1 至 0.41.71.5 的引擎优化和稳定性修复。"
+  },
+  ".timeline-card:has([data-jump-version=\"release-0.41.80-46-windows\"])>ul.df-list>li:nth-child(3)": {
+   "text": "保留 Drone Flames PC 的界面、联机及创意工坊。"
+  },
+  ".timeline-card:has([data-jump-version=\"release-0.41.80-46-windows\"])>ul.df-list>li:nth-child(6)": {
+   "text": "保留 Drone Flames PC 的界面、联机及创意工坊。"
+  },
+  ".version-row:has([data-id=\"hotfix-0.41.71.3-43-windows\"]) .vrow-note": {
+   "text": "0.41.71 系列稳定性与性能修复。解决开战、战斗和新建对局时的崩溃，更正窗口标题版本号，移植 31 项原生优化。"
+  },
+  ".timeline-card:has([data-jump-version=\"hotfix-0.41.71.3-43-windows\"])>.briefing-lead": {
+   "text": "0.41.71 系列稳定性与性能修复。解决开战、战斗和新建对局时的崩溃，更正窗口标题版本号，移植 31 项原生优化。"
+  },
+  ".timeline-card:has([data-jump-version=\"hotfix-0.41.71.3-43-windows\"]) h3": {
+   "text": "v0.41.71.3 · 稳定性与帧率修复"
+  },
+  ".timeline-card:has([data-jump-version=\"hotfix-0.41.71.3-43-windows\"])>ul.df-list>li:nth-child(1)": {
+   "text": "修复开战、新建对局和战斗时的常见崩溃，补全战斗模拟、地图图层、侦察、无人机与地面装备的 33 处 AOT 跳转。"
+  },
+  ".timeline-card:has([data-jump-version=\"hotfix-0.41.71.3-43-windows\"])>ul.df-list>li:nth-child(2)": {
+   "text": "修复新建对局检查国家和城市名称时的崩溃。"
+  },
+  ".timeline-card:has([data-jump-version=\"hotfix-0.41.71.3-43-windows\"])>ul.df-list>li:nth-child(3)": {
+   "text": "更正窗口标题和原生接口中的版本号，修复启动时图标加载失败。"
+  },
+  ".timeline-card:has([data-jump-version=\"hotfix-0.41.71.3-43-windows\"])>ul.df-list>li:nth-child(4)": {
+   "text": "移植 31 项原生性能优化，提升字符串、字典、数组等常用类型及对象绑定的处理效率。"
+  },
+  ".timeline-card:has([data-jump-version=\"hotfix-0.41.71.3-43-windows\"])>ul.df-list>li:nth-child(5)": {
+   "text": "包含 0.41.71.1 与 0.41.71.2 的全部修复，涵盖 Luau 虚拟机、更多规则界面、模组编辑器和游戏配置。"
+  },
+  ".version-row:has([data-id=\"hotfix-0.41.31.10-38-windows\"]) .vrow-note": {
+   "text": "优化界面布局和大厅玩家操作，更新个人资料图标和高亮显示。"
+  },
+  ".timeline-card:has([data-jump-version=\"hotfix-0.41.31.10-38-windows\"])>.briefing-lead": {
+   "text": "优化界面布局和大厅玩家操作，更新个人资料图标和高亮显示。"
+  },
+  ".version-row:has([data-id=\"0.41.31.5-windows\"]) .vrow-note": {
+   "text": "Windows x64 正式版。优化原生引擎，新增联机房间延迟面板，更新创意工坊并改善稳定性。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.31.5-windows\"])>.briefing-lead": {
+   "text": "Windows x64 正式版。优化原生引擎，新增联机房间延迟面板，更新创意工坊并改善稳定性。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.31.5-windows\"]) h3": {
+   "text": "v0.41.31.5 · 引擎优化、房间延迟与问题修复"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.31.5-windows\"])>ul.df-list>li:nth-child(1)": {
+   "text": "优化 Windows、macOS 和 Linux 原生引擎，加快地图、天气和模拟运算。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.31.5-windows\"])>ul.df-list>li:nth-child(2)": {
+   "text": "修复 macOS 12 Monterey 启动崩溃，改进菜单初始化和输入处理。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.31.5-windows\"])>ul.df-list>li:nth-child(3)": {
+   "text": "联机房间新增“服务器延迟”面板，显示每位玩家的延迟，并提供高延迟警告。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.31.5-windows\"])>ul.df-list>li:nth-child(4)": {
+   "text": "完善工坊下载量、赞踩、标识、标签和分页显示，服务器更新不再中断对局。"
+  },
+  ".version-row:has([data-id=\"0.41.31.4\"]) .vrow-note": {
+   "text": "面向 Windows、Android 和 Linux，修复联机不可用、地图模组、Luau 虚拟机、对局统计、大厅聊天及工坊问题。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.31.4\"])>.briefing-lead": {
+   "text": "面向 Windows、Android 和 Linux，修复联机不可用、地图模组、Luau 虚拟机、对局统计、大厅聊天及工坊问题。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.31.4\"]) h3": {
+   "text": "v0.41.31.4 · 修复联机、工坊及多人游戏问题"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.31.4\"])>ul.df-list>li:nth-child(1)": {
+   "text": "修复“本设备无法联机”错误，改善联网失败时的服务器回退。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.31.4\"])>ul.df-list>li:nth-child(2)": {
+   "text": "修复个人资料中对局胜负场次统计错误。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.31.4\"])>ul.df-list>li:nth-child(3)": {
+   "text": "优化房间聊天消息投递，新增未读标记。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.31.4\"])>ul.df-list>li:nth-child(4)": {
+   "text": "修复 Luau 虚拟机在 2048×2048 地图上的崩溃和重启时的死循环。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.31.4\"])>ul.df-list>li:nth-child(5)": {
+   "text": "镜头最大缩放倍率由 4 倍提高至 8 倍。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.31.4\"])>ul.df-list>li:nth-child(6)": {
+   "text": "在工坊编辑器输入文字时，不再误触数字快捷键。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.31.4\"])>ul.df-list>li:nth-child(7)": {
+   "text": "修复工坊地图应用模组时的问题，新增模组制作指南。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.31.4\"])>ul.df-list>li:nth-child(8)": {
+   "text": "修复电脑版账号的登录和注册界面。"
+  },
+  ".timeline-card:has([data-jump-version=\"0.41.31.4\"])>ul.df-list>li:nth-child(9)": {
+   "text": "在创意工坊中显示模组被删除或拒绝的原因。"
+  },
+  ".version-row:has([data-id=\"crossplay-0.42.13.1-windows\"]) .vrow-note": {
+   "text": "Drone Flames PC 稳定版，支持联机对战和新版个人资料页。"
+  },
+  ".timeline-card:has([data-jump-version=\"crossplay-0.42.13.1-windows\"])>.briefing-lead": {
+   "text": "Drone Flames PC 稳定版，支持联机对战和新版个人资料页。"
+  },
+  ".timeline-card:has([data-jump-version=\"crossplay-0.42.13.1-windows\"])>ul.df-list>li:nth-child(1)": {
+   "text": "访客可以单机游玩。使用联机功能前，请在启动器登录账号。"
+  },
+  ".version-row:has([data-id=\"crossplay-0.42.13.10-windows\"]) .vrow-note": {
+   "text": "如需联机，请将启动器更新至 1.1.20。"
+  },
+  ".timeline-card:has([data-jump-version=\"crossplay-0.42.13.10-windows\"])>.briefing-lead": {
+   "text": "如需联机，请将启动器更新至 1.1.20。"
+  },
+  ".timeline-card:has([data-jump-version=\"crossplay-0.42.13.10-windows\"])>ul.df-list>li:nth-child(1)": {
+   "text": "修复频繁请求时无法正常从个人资料页返回的问题。"
+  },
+  ".timeline-card:has([data-jump-version=\"crossplay-0.42.13.10-windows\"])>ul.df-list>li:nth-child(2)": {
+   "text": "更新大厅和个人资料页中的玩家标识。"
+  },
+  ".timeline-card:has([data-jump-version=\"crossplay-0.42.13.10-windows\"])>ul.df-list>li:nth-child(3)": {
+   "text": "改善与新版启动器的兼容性。"
+  }
+ },
+ "mcp_custom_css": "/* DF-ZH-1.1.20 */\ninput,textarea,pre,code,[contenteditable],#acc-username,.acc-name,.match-players,#set-saves-path,#st-mcp-token,#set-mcp-token,.briefing-meta>span:first-child,.vrow-filename,.profile-name,.player-name,.user-name,#set-about-line,.auth-user,.custom-video-name,.custom-video-file,#server-text{font-family:\"Segoe UI\",\"Microsoft YaHei UI\",sans-serif!important;font-feature-settings:\"rlig\" 0,\"liga\" 0,\"calt\" 0!important}\n:root{--font-body:\"Rubik\",\"Microsoft YaHei UI\",sans-serif;--font-display:\"RussoOne\",\"Microsoft YaHei UI\",sans-serif}\n[data-i18n],.df-btn,.nav-text,.df-section-title,.setting-label,.setting-hint,.df-tab{letter-spacing:normal!important}\n.titlebar-brand{white-space:nowrap}\n#btn-acc-logout,#btn-acc-stats{white-space:nowrap}\n#launcher-language option{font-family:\"Segoe UI\",\"Microsoft YaHei UI\",sans-serif}\n#launcher-language{font-family:\"Segoe UI\",\"Microsoft YaHei UI\",sans-serif}\ninput::placeholder{font-family:Rubik,\"Microsoft YaHei UI\",sans-serif!important;font-feature-settings:\"rlig\" 1!important}\n#settings-dialog .setting-hint{line-height:1.55}\n\n/* Preserve nicknames and file names even if they happen to be common menu words. */\n.home-acc-head>strong,.stats-acc-left>div>strong,#set-root,.auth-user,.set-path,.account-username,.custom-bg-name,.mcp-log,textarea,[contenteditable=true]{font-family:\"Segoe UI\",\"Microsoft YaHei UI\",sans-serif!important;font-feature-settings:\"rlig\" 0!important}\n#auth-dialog:has([data-auth-mode=\"login\"].active) #auth-hint,#auth-dialog:has([data-auth-mode=\"register\"].active) #auth-hint{font-size:0!important}\n#auth-dialog:has([data-auth-mode=\"login\"].active) #auth-hint::after{content:\"登录 Drone Flames PC 账号（droneflames.fun），即可同步游戏时长、横幅和对局记录。\";font-size:13px;line-height:1.55}\n#auth-dialog:has([data-auth-mode=\"register\"].active) #auth-hint::after{content:\"创建 Drone Flames PC 账号（droneflames.fun）。昵称可用 2 至 24 个字符，密码至少 4 个字符。\";font-size:13px;line-height:1.55}\n#briefing-bullets>li::before{font-size:12px}\n#launcher-language{min-width:96px}\n#btn-global-search span,#btn-open-studio span,.df-section-title,.acc-logged-in .df-text-btn{font-weight:550}\n#btn-hours-stats,#btn-open-saves,#btn-open-versions-dir,.setting-hint,.blog-card-body,.briefing-lead,.nav-text{font-weight:480}\n#version-search::placeholder,#cmd-search-input::placeholder{font-feature-settings:\"rlig\" 1!important}\n.blog-card,.blog-card-body,.blog-card .briefing-lead,.blog-card-title,.hbi-title,.hbi-excerpt,.notif-body,.notif-title,.notification-message,.rich-text,.rich-callout,.timeline-card .df-list{font-feature-settings:\"ss01\" 1;word-break:normal;overflow-wrap:break-word;text-wrap:wrap;hyphens:none}\n.blog-card-body{font-weight:420;line-height:1.66}\n.blog-card .briefing-lead,.blog-card-body{overflow-wrap:normal;white-space:pre-line;padding-inline-end:16em;box-sizing:border-box;max-inline-size:106em;line-height:1.68;overflow:visible}\n.blog-card-body a,.blog-card-body code,.blog-card .briefing-lead a,.blog-card .briefing-lead code{overflow-wrap:anywhere}\n.blog-card.pinned .blog-card-body{max-inline-size:65.46em;padding-inline-end:clamp(0em,100% - 49.46em,16em);font-size:min(calc(13px * var(--ui-scale,1)),calc((100vw - 347px)/50))!important}\nbody:has(.version-row.selected [data-id=\"crossplay-0.42.13.11-testers\"]) #briefing-lead{font-size:0!important}body:has(.version-row.selected [data-id=\"crossplay-0.42.13.11-testers\"]) #briefing-lead::after{content:\"修复了 Windows 版反复崩溃、游戏退出异常和联机对局报告发送失败的问题。\";font:inherit;font-size:13px!important;line-height:1.5}\nbody:has(.version-row.selected [data-id=\"crossplay-0.42.13.11-testers\"]) #briefing-bullets>li:nth-child(1){font-size:0!important}body:has(.version-row.selected [data-id=\"crossplay-0.42.13.11-testers\"]) #briefing-bullets>li:nth-child(1)::after{content:\"修复 Godot 队列溢出导致 Windows 版反复崩溃的问题。\";font:inherit;font-size:12px!important;line-height:1.5}\nbody:has(.version-row.selected [data-id=\"crossplay-0.42.13.11-testers\"]) #briefing-bullets>li:nth-child(2){font-size:0!important}body:has(.version-row.selected [data-id=\"crossplay-0.42.13.11-testers\"]) #briefing-bullets>li:nth-child(2)::after{content:\"修复游戏退出异常。\";font:inherit;font-size:12px!important;line-height:1.5}\nbody:has(.version-row.selected [data-id=\"crossplay-0.42.13.11-testers\"]) #briefing-bullets>li:nth-child(3){font-size:0!important}body:has(.version-row.selected [data-id=\"crossplay-0.42.13.11-testers\"]) #briefing-bullets>li:nth-child(3)::after{content:\"恢复联机对局报告的发送。\";font:inherit;font-size:12px!important;line-height:1.5}\nbody:has(.version-row.selected [data-id=\"0.42.12.3\"]) #briefing-lead{font-size:0!important}body:has(.version-row.selected [data-id=\"0.42.12.3\"]) #briefing-lead::after{content:\"Windows、Linux 和 Android 升级至 0.42.12，修复渲染、多线程和联机界面问题，改善稳定性。\";font:inherit;font-size:13px!important;line-height:1.5}\nbody:has(.version-row.selected [data-id=\"0.42.12.3\"]) #briefing-bullets>li:nth-child(1){font-size:0!important}body:has(.version-row.selected [data-id=\"0.42.12.3\"]) #briefing-bullets>li:nth-child(1)::after{content:\"完整移植 0.42.12 的新内容、资源、美术素材与玩法。\";font:inherit;font-size:12px!important;line-height:1.5}\nbody:has(.version-row.selected [data-id=\"0.42.12.3\"]) #briefing-bullets>li:nth-child(2){font-size:0!important}body:has(.version-row.selected [data-id=\"0.42.12.3\"]) #briefing-bullets>li:nth-child(2)::after{content:\"修复大型地图上建筑和树木在深度排序时消失的问题，更正对象 ID 掩码。\";font:inherit;font-size:12px!important;line-height:1.5}\nbody:has(.version-row.selected [data-id=\"0.42.12.3\"]) #briefing-bullets>li:nth-child(3){font-size:0!important}body:has(.version-row.selected [data-id=\"0.42.12.3\"]) #briefing-bullets>li:nth-child(3)::after{content:\"修复新版多人游戏界面重复显示局域网和互联网标签的问题。\";font:inherit;font-size:12px!important;line-height:1.5}\nbody:has(.version-row.selected [data-id=\"0.42.12.3\"]) #briefing-bullets>li:nth-child(4){font-size:0!important}body:has(.version-row.selected [data-id=\"0.42.12.3\"]) #briefing-bullets>li:nth-child(4)::after{content:\"可使用 DF-Pulse 从 0.41.98、0.41.98.1 或 0.42.12.2 快速增量更新至 0.42.12.3。\";font:inherit;font-size:12px!important;line-height:1.5}\nbody:has(.version-row.selected [data-id=\"0.41.80.1\"]) #briefing-lead{font-size:0!important}body:has(.version-row.selected [data-id=\"0.41.80.1\"]) #briefing-lead::after{content:\"新闻、评论和媒体频道新增英文显示。恢复所有平台的媒体索引和词典。\";font:inherit;font-size:13px!important;line-height:1.5}\nbody:has(.version-row.selected [data-id=\"0.41.71.5\"]) #briefing-lead{font-size:0!important}body:has(.version-row.selected [data-id=\"0.41.71.5\"]) #briefing-lead::after{content:\"采用 Godot 4.7.2 引擎，集成原生接口和 WebRTC。\";font:inherit;font-size:13px!important;line-height:1.5}\nbody:has(.version-row.selected [data-id=\"0.41.71.4\"]) #briefing-lead{font-size:0!important}body:has(.version-row.selected [data-id=\"0.41.71.4\"]) #briefing-lead::after{content:\"采用 Godot 4.7.2 引擎，集成原生接口和 WebRTC。\";font:inherit;font-size:13px!important;line-height:1.5}\nbody:has(.version-row.selected [data-id=\"0.41.31.1\"]) #briefing-lead{font-size:0!important}body:has(.version-row.selected [data-id=\"0.41.31.1\"]) #briefing-lead::after{content:\"紧急修复 Windows 和 Linux 版 0.41.31 中的启动限制，恢复多人游戏、个人资料、登录与创意工坊。\";font:inherit;font-size:13px!important;line-height:1.5}\nbody:has(.version-row.selected [data-id=\"0.41.31\"]) #briefing-lead{font-size:0!important}body:has(.version-row.selected [data-id=\"0.41.31\"]) #briefing-lead::after{content:\"升级至官方 0.41.31，整合前八轮帧率优化，新增 120 FPS 模式、动态人口、空袭警报、装备皮肤、战争统计和存档云同步，并改进创意工坊。\";font:inherit;font-size:13px!important;line-height:1.5}\nbody:has(.version-row.selected [data-id=\"0.41.15.4\"]) #briefing-lead{font-size:0!important}body:has(.version-row.selected [data-id=\"0.41.15.4\"]) #briefing-lead::after{content:\"恢复原版旗帜编辑器，支持实时预览和键鼠操作。允许使用真实城市名，修复更新弹窗和服务器问题，并在联机列表加入刷新按钮。\";font:inherit;font-size:13px!important;line-height:1.5}\nbody:has(.version-row.selected [data-id=\"0.41.15.3\"]) #briefing-lead{font-size:0!important}body:has(.version-row.selected [data-id=\"0.41.15.3\"]) #briefing-lead::after{content:\"修复窗口超出屏幕和底栏初始位置错误，新增玩家加入大厅的提示音，重做旗帜编辑器。\";font:inherit;font-size:13px!important;line-height:1.5}\nbody:has(.version-row.selected [data-id=\"0.41.15.2\"]) #briefing-lead{font-size:0!important}body:has(.version-row.selected [data-id=\"0.41.15.2\"]) #briefing-lead::after{content:\"跨平台紧急修复，解决长时间对局（约 35 至 45 分钟）、拉近镜头查看空降和生成爆炸弹坑时的主要崩溃问题。\";font:inherit;font-size:13px!important;line-height:1.5}\nbody:has(.version-row.selected [data-id=\"0.41.12.7\"]) #briefing-lead{font-size:0!important}body:has(.version-row.selected [data-id=\"0.41.12.7\"]) #briefing-lead::after{content:\"改善 Windows 长时间对局的性能，完整保留原有着色器、特效与光照。\";font:inherit;font-size:13px!important;line-height:1.5}\nbody:has(.version-row.selected [data-id=\"0.33.5.38-stable\"]) #briefing-lead{font-size:0!important}body:has(.version-row.selected [data-id=\"0.33.5.38-stable\"]) #briefing-lead::after{content:\"经典开源分支 0.33.5 的最终稳定版。\";font:inherit;font-size:13px!important;line-height:1.5}\nbody:has(.version-row.selected [data-id=\"release-0.41.98-49-windows\"]) #briefing-lead{font-size:0!important}body:has(.version-row.selected [data-id=\"release-0.41.98-49-windows\"]) #briefing-lead::after{content:\"升级至 0.41.98。切换地图时释放更多内存，修复对局中关闭游戏导致的崩溃。\";font:inherit;font-size:13px!important;line-height:1.5}\nbody:has(.version-row.selected [data-id=\"release-0.41.80-46-windows\"]) #briefing-lead{font-size:0!important}body:has(.version-row.selected [data-id=\"release-0.41.80-46-windows\"]) #briefing-lead::after{content:\"升级至 0.41.80，移植电脑版的性能优化和稳定性修复。\";font:inherit;font-size:13px!important;line-height:1.5}\nbody:has(.version-row.selected [data-id=\"hotfix-0.41.71.3-43-windows\"]) #briefing-lead{font-size:0!important}body:has(.version-row.selected [data-id=\"hotfix-0.41.71.3-43-windows\"]) #briefing-lead::after{content:\"0.41.71 系列稳定性与性能修复。解决开战、战斗和新建对局时的崩溃，更正窗口标题版本号，移植 31 项原生优化。\";font:inherit;font-size:13px!important;line-height:1.5}\nbody:has(.version-row.selected [data-id=\"hotfix-0.41.31.10-38-windows\"]) #briefing-lead{font-size:0!important}body:has(.version-row.selected [data-id=\"hotfix-0.41.31.10-38-windows\"]) #briefing-lead::after{content:\"优化界面布局和大厅玩家操作，更新个人资料图标和高亮显示。\";font:inherit;font-size:13px!important;line-height:1.5}\nbody:has(.version-row.selected [data-id=\"0.41.31.5-windows\"]) #briefing-lead{font-size:0!important}body:has(.version-row.selected [data-id=\"0.41.31.5-windows\"]) #briefing-lead::after{content:\"Windows x64 正式版。优化原生引擎，新增联机房间延迟面板，更新创意工坊并改善稳定性。\";font:inherit;font-size:13px!important;line-height:1.5}\nbody:has(.version-row.selected [data-id=\"0.41.31.4\"]) #briefing-lead{font-size:0!important}body:has(.version-row.selected [data-id=\"0.41.31.4\"]) #briefing-lead::after{content:\"面向 Windows、Android 和 Linux，修复联机不可用、地图模组、Luau 虚拟机、对局统计、大厅聊天及工坊问题。\";font:inherit;font-size:13px!important;line-height:1.5}\nbody:has(.version-row.selected [data-id=\"crossplay-0.42.13.1-windows\"]) #briefing-lead{font-size:0!important}body:has(.version-row.selected [data-id=\"crossplay-0.42.13.1-windows\"]) #briefing-lead::after{content:\"Drone Flames PC 稳定版，支持联机对战和新版个人资料页。\";font:inherit;font-size:13px!important;line-height:1.5}\nbody:has(.version-row.selected [data-id=\"crossplay-0.42.13.1-windows\"]) #briefing-bullets>li:nth-child(1){font-size:0!important}body:has(.version-row.selected [data-id=\"crossplay-0.42.13.1-windows\"]) #briefing-bullets>li:nth-child(1)::after{content:\"访客可以单机游玩。使用联机功能前，请在启动器登录账号。\";font:inherit;font-size:12px!important;line-height:1.5}\nbody:has(.version-row.selected [data-id=\"crossplay-0.42.13.10-windows\"]) #briefing-lead{font-size:0!important}body:has(.version-row.selected [data-id=\"crossplay-0.42.13.10-windows\"]) #briefing-lead::after{content:\"如需联机，请将启动器更新至 1.1.20。\";font:inherit;font-size:13px!important;line-height:1.5}\nbody:has(.version-row.selected [data-id=\"crossplay-0.42.13.10-windows\"]) #briefing-bullets>li:nth-child(1){font-size:0!important}body:has(.version-row.selected [data-id=\"crossplay-0.42.13.10-windows\"]) #briefing-bullets>li:nth-child(1)::after{content:\"修复频繁请求时无法正常从个人资料页返回的问题。\";font:inherit;font-size:12px!important;line-height:1.5}\nbody:has(.version-row.selected [data-id=\"crossplay-0.42.13.10-windows\"]) #briefing-bullets>li:nth-child(2){font-size:0!important}body:has(.version-row.selected [data-id=\"crossplay-0.42.13.10-windows\"]) #briefing-bullets>li:nth-child(2)::after{content:\"更新大厅和个人资料页中的玩家标识。\";font:inherit;font-size:12px!important;line-height:1.5}\nbody:has(.version-row.selected [data-id=\"crossplay-0.42.13.10-windows\"]) #briefing-bullets>li:nth-child(3){font-size:0!important}body:has(.version-row.selected [data-id=\"crossplay-0.42.13.10-windows\"]) #briefing-bullets>li:nth-child(3)::after{content:\"改善与新版启动器的兼容性。\";font:inherit;font-size:12px!important;line-height:1.5}"
+}

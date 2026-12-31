@@ -3,3 +3,7 @@
 patch/** -text !eol whitespace=cr-at-eol
 *.png binary
 *.zip binary
+# Ship tested display resources byte-for-byte on all platforms.
+pc-0.42/game/bin/** -text !eol whitespace=cr-at-eol
+pc-0.42/launcher/data/** -text !eol whitespace=cr-at-eol
+*.ttf binary

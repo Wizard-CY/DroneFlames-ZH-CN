@@ -1,0 +1,92 @@
+[
+ {
+  "id": "bn_intercept",
+  "title": "防空拦截",
+  "desc": "大都市的夜空",
+  "frames": 8,
+  "fps": 8,
+  "w": 150,
+  "h": 36
+ },
+ {
+  "id": "bn_flares",
+  "title": "红外诱饵弹",
+  "desc": "直升机投放红外诱饵弹",
+  "frames": 8,
+  "fps": 8,
+  "w": 150,
+  "h": 36
+ },
+ {
+  "id": "bn_airfield",
+  "title": "军用机场",
+  "desc": "攻击机起飞",
+  "frames": 8,
+  "fps": 8,
+  "w": 150,
+  "h": 36
+ },
+ {
+  "id": "bn_swarm",
+  "title": "无人机群",
+  "desc": "无人机夜袭",
+  "frames": 8,
+  "fps": 8,
+  "w": 150,
+  "h": 36
+ },
+ {
+  "id": "bn_dawn",
+  "title": "燃烧的地平线",
+  "desc": "黎明时分的战斗警报",
+  "frames": 8,
+  "fps": 6,
+  "w": 150,
+  "h": 36
+ },
+ {
+  "id": "bn_orbit",
+  "title": "轨道视角",
+  "desc": "卫星侦察",
+  "frames": 8,
+  "fps": 6,
+  "w": 150,
+  "h": 36
+ },
+ {
+  "id": "bn_radar",
+  "title": "雷达监测",
+  "desc": "雷达与空域监控",
+  "frames": 8,
+  "fps": 8,
+  "w": 150,
+  "h": 36
+ },
+ {
+  "id": "bn_topo",
+  "title": "指挥部地图",
+  "desc": "地形与打击路线",
+  "frames": 8,
+  "fps": 8,
+  "w": 150,
+  "h": 36
+ },
+ {
+  "id": "bn_dev",
+  "title": "无人机蓝图",
+  "desc": "无人机工程图",
+  "frames": 8,
+  "fps": 8,
+  "w": 150,
+  "h": 36
+ },
+ {
+  "id": "bn_sunset",
+  "title": "绯红落日",
+  "desc": "暮色中的城市剪影",
+  "frames": 8,
+  "fps": 6,
+  "w": 150,
+  "h": 36
+ }
+]

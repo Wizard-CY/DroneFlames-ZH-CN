@@ -1,34 +1,48 @@
-DroneFlames 简体中文补丁
-适用于 Windows PC 移植版 0.33.5.41
+DroneFlames 简体中文补丁 · v2.0.0
+Windows PC 0.42.13.11 / DroneFlames Launcher 1.1.20
+项目仓库  https://github.com/Wizard-CY/DroneFlames-ZH-CN
 
-原游戏 · DroneFlames
-  制作团队　　　SNAIPIX STUDIO
-  游戏设计　　　Oleksandr Kolesnyk
-  主要开发　　　Oleksandr Posmarenko
-  军事技术顾问　Mykyta Povar
-  以上署名来自游戏片头。完整制作名单以原游戏为准。
+原作与原有中文
+  DroneFlames · SNAIPIX STUDIO
+  游戏设计　　　　Oleksandr Kolesnyk
+  主要开发　　　　Oleksandr Posmarenko
+  军事技术顾问　　Mykyta Povar
+  上述署名来自游戏片头。原游戏制作团队及原有多语言译者的完整名单以游戏内署名为准。
 
-PC 移植
-  移植作者　　　@good_boy_irl
-  维护社区　　　@droneflamesmod
-  移植版加载页列出的主开发者　@nufxa
-  发布仓库　　　makkaX2 / DroneFlames-PC-Port
+PC 移植与原启动器
+  Drone Flames PC · @droneflamesmod
+  https://droneflames.fun/
+  https://t.me/droneflamesmod
+  该版移植署名见游戏随附的 DRONE_FLAMES_PC_CREDITS.txt。
+  原启动器与联机服务、原始英文和俄文文案归 PC 移植团队及相应作者。
+
+简中补充与维护
+  YunShan_You（悠云山） · GitHub 账号 Wizard-CY
+  https://github.com/Wizard-CY
+  游戏动态文本、名称显示适配、启动器汉化、中文排版、安装与还原工具、指南和校验工具。
+
+名称规则与早期 PC 版本
+  早期移植作者 @good_boy_irl，维护社区 @droneflamesmod，早期加载页所列主开发者 @nufxa。
+  makkaX2 / DroneFlames-PC-Port。新版名称显示沿用早期词表和名称生成规则。
+  https://github.com/makkaX2/DroneFlames-PC-Port/tree/f1cb9131836c952233f0b6a4e55d41ca10f25cf4
   https://github.com/makkaX2/DroneFlames-PC-Port/releases/tag/v0.33.5.41
 
-模组目录与说明
-  来源　　　　　PC 版内置目录与 makkaX2 / DroneFlames-Mods
-  https://github.com/makkaX2/DroneFlames-Mods/blob/main/catalog.json
-  目录所列作者　@good_boy_irl、@CryptoAngelazaz、@tokio_drifter、@witching1
-  各模组的具体署名以游戏内作者栏和原发布页为准。本补丁不包含模组本体。
-
-社区中文词库
-  来源　　　　　zxw0627 / droneflames-web 的 payload.zip 中的 zh.po
+旧版 0.33.5.41 的译文与模组资料
+  基础中文词库来自 zxw0627 / droneflames-web 的 payload.zip 中的 zh.po。
   https://github.com/zxw0627/droneflames-web/blob/3f7f2ff9e01a3a48020a6fb3e314527ac5d0a334/payload.zip
+  模组说明参考 PC 版内置目录和 makkaX2 / DroneFlames-Mods。
+  https://github.com/makkaX2/DroneFlames-Mods/blob/main/catalog.json
+  目录所列作者 @good_boy_irl、@CryptoAngelazaz、@tokio_drifter、@witching1。
+  各模组的具体署名以游戏内作者栏和原发布页为准。
 
-本版简中补丁
-  汉化适配与维护　YunShan_You（悠云山）
-  https://github.com/Wizard-CY/DroneFlames-ZH-CN
+启动器补丁的字体
+  DF Han UI 与 DF Han Head 基于 Noto Sans SC 子集制作，修改版采用 SIL Open Font License 1.1。
+  Noto Sans SC · Copyright 2014–2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.
+  字体修改与中文排版规则  YunShan_You（悠云山）。授权全文见启动器补丁的 OFL.txt。
+  原启动器的 Rubik 和 Russo One 由玩家自己的安装目录提供，补丁仅在该电脑本地备份。
+  Rubik · Copyright 2015 The Rubik Project Authors (https://github.com/googlefonts/rubik).
+  Russo One · Copyright (c) 2011–2012, Jovanny Lemonad (jovanny.ru), with Reserved Font Name "Russo".
 
-感谢原游戏团队、PC 移植社区、模组作者和中文译文贡献者。
-本补丁由社区独立维护，与原游戏和移植团队没有官方隶属关系。
-游戏、上游代码及已有译文的权利归各自权利人所有。
+感谢游戏开发者、PC 移植团队、模组作者、中文译文贡献者以及报告问题的玩家。
+本项目由社区独立维护，不代表原作或移植团队。游戏、上游代码和已有译文的权利归各自权利人。
+公开发布的汉化补丁不包含游戏本体、原启动器程序、联机服务程序或第三方模组。

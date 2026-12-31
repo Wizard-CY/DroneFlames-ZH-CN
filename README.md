@@ -1,97 +1,76 @@
 # DroneFlames 简体中文补丁
 
-**v1.1.0 修复了工坊、对局弹窗和国家列表里的俄文残留。** 适用于 **Windows PC 移植版 0.33.5.41**，默认使用简体中文。补丁由社区独立制作，需自行准备游戏本体。
+**v2.0.0** 适配 Windows PC 移植版 **0.42.13.11** 和 **DroneFlames Launcher 1.1.20**。游戏内简中补充和启动器中文界面可以独立安装，也可以一起使用。
 
-**汉化适配与维护**　YunShan_You（悠云山）　·　[完整署名](CREDITS.txt)
+原作 **SNAIPIX STUDIO**　·　PC 移植 **@droneflamesmod**　·　汉化适配与维护 **[YunShan_You（悠云山）](https://github.com/Wizard-CY)**　·　[完整署名](CREDITS.txt)
 
-**[下载汉化补丁 ZIP · v1.1.0](https://github.com/Wizard-CY/DroneFlames-ZH-CN/releases/download/v1.1.0/DroneFlames-ZH-CN-PC-0.33.5.41-v1.1.0.zip)**　·　[发行说明](https://github.com/Wizard-CY/DroneFlames-ZH-CN/releases/tag/v1.1.0)　·　[校验值](SHA256SUMS.txt)
+## 选择下载
+
+| 你想汉化的部分 | 适用版本 | 下载 | 安装方法 |
+| --- | --- | --- | --- |
+| 游戏内的地名、媒体、工坊和弹窗 | PC 0.42.13.11 | **[游戏补丁 ZIP](https://github.com/Wizard-CY/DroneFlames-ZH-CN/releases/download/v2.0.0/DroneFlames-ZH-CN-PC-0.42.13.11-v2.0.0.zip)** | [把文件放入游戏的 bin 目录](#游戏补丁) |
+| 打开游戏前的启动器 | Launcher 1.1.20 | **[启动器补丁 ZIP](https://github.com/Wizard-CY/DroneFlames-ZH-CN/releases/download/v2.0.0/DroneFlames-ZH-CN-Launcher-1.1.20-v2.0.0.zip)** | [用随包工具安装或还原](#启动器补丁) |
+| 旧版游戏 | PC 0.33.5.41 | [旧版 v1.1.0 ZIP](https://github.com/Wizard-CY/DroneFlames-ZH-CN/releases/download/v1.1.0/DroneFlames-ZH-CN-PC-0.33.5.41-v1.1.0.zip) | [旧版安装、升级和截图](docs/pc-0.33.5.41.md) |
+
+[发行说明](https://github.com/Wizard-CY/DroneFlames-ZH-CN/releases/tag/v2.0.0)　·　[SHA-256 校验值](SHA256SUMS.txt)　·　[测试与构建说明](docs/pc-0.42.md)　·　[PC 移植团队下载归档](https://droneflames.fun/en/downloads/archive/)
 
 > [!IMPORTANT]
-> 先用记事本打开游戏目录下的 `version_info.json`，确认 `version` 为 `0.33.5.41`。该版本的主菜单底部可能显示 `0.33.5.39`，请以版本文件为准。补丁只支持上述 PC 版本，游戏本体请自行准备。
+> 请自行准备匹配的游戏或启动器。游戏版本以 `version_info.json` 为准，主菜单可能只显示 v0.42.12。补丁不会授予测试版或服务器访问权限。0.33 和 0.42 两代补丁的目录结构不同，请勿混装。
 
-![中文主菜单，可见开始游戏、多人游戏、模组、教程和设置](docs/images/main.png)
+![启动器离线预览，中文首页包含版本概览、视频介绍和开始游戏按钮](docs/images/launcher-1.1.20/home.png)
 
-## 从 v1.0.0 或 v1.0.1 升级
+*图片来自隔离的启动器界面预览，昵称、路径、时长和联网状态均为示例数据。*
 
-退出游戏，备份旧版的 `df_zh/texts.zip`。从下载的 ZIP 中取出同名文件，替换游戏目录下的 **`df_zh/texts.zip`**，然后重新启动。引导脚本和安装配置沿用旧版，无需删除存档或重装游戏。
+## 游戏补丁
 
-## 首次安装
+在游戏原有简体中文的基础上，补充部分工坊、菜单和 PC 提示，调整新闻标题与评论、外交信件和确认弹窗。名称词表包含 **49,061 种拼写**，对应 **23,478 个不同中文显示名**。转换只作用于显示，保留存档中的原始标识。
 
-1. 退出游戏，打开包含 `DroneFlames.exe` 的文件夹。若已有 `override.cfg` 或 `df_zh`，请先备份并确认其来源，避免覆盖其他扩展。
-2. 解压上方下载的补丁 ZIP。把里面的 **`override.cfg` 和整个 `df_zh` 文件夹** 放到 `DroneFlames.exe` 旁边。保留 `df_zh` 里的 `texts.zip`，不要再解压它。
-3. 使用原来的快捷方式或 `Start_DroneFlames.bat` 启动。无需打开模组功能。想继续使用当前汉化时，更新提示请选择 **稍后再说 / 取消下载**。
+1. 从启动器的版本列表打开 **0.42.13.11** 的目录，退出游戏。找到与 `version_info.json` 同级的 `bin`，备份已有的 `override.cfg`、`dfzh_ui` 和重要存档。
+2. 解压游戏补丁，将 **`bin/dfzh_ui`** 放入游戏的 `bin`。检查 `bin/dfzh_ui/main.gd`、`zh.json` 和 `names.json` 是否在同一目录。
+3. 如果原来没有 `bin/override.cfg`，复制补丁里的同名文件。如果已经有配置，请保留原来的内容，在 `[autoload]` 段中添加下面一行。缺少该段时，先单独写一行 `[autoload]`。同一项只注册一次。
 
-压缩包内的 `CREDITS.txt` 记录了原作、移植和汉化的署名，无需复制到游戏目录。
+   ```ini
+   DFChineseSupplement="*res://dfzh_ui/main.gd"
+   ```
 
-安装后，目录中应能看到这些文件。
+4. 使用原启动器进入游戏，在设置中选择**简体中文**。切换到其他语言时，补充翻译会停用。
 
-```text
-DroneFlames.exe
-DroneFlames.pck
-version_info.json
-override.cfg          ← 补丁
-df_zh/                ← 补丁
-├── boot.gd
-└── texts.zip
-```
+**卸载**　退出游戏，移走本次添加的 `dfzh_ui` 和 `override.cfg`。手动合并过配置的玩家只需移除上述注册行。安装前有同名文件时，请还原自己的备份。详见[游戏补丁说明](pc-0.42/game/README.txt)。
 
-如果下载了 GitHub 自动生成的源码压缩包，请打开其中的 [patch](patch) 文件夹，只复制其内部的两项。不要把仓库目录或名为 `patch` 的外层文件夹放进游戏目录。
+## 启动器补丁
 
-## 汉化效果
+覆盖首页、设置、版本列表、已知版本的更新说明、部分博客内容、登录与联机提示，以及 **8 个视频和 10 个横幅**的标题和介绍。
 
-### v1.1.0 修复了哪些漏译
+1. 原启动器至少运行一次，让它建立本机配置。等待下载完成，保存正在编辑的内容，关闭游戏，并从系统托盘**完全退出启动器**。
+2. 将启动器补丁完整解压到一个独立目录，保留 `Launcher-ZH.exe` 旁的 `data` 文件夹。
+3. 双击 **`Launcher-ZH.exe`**，点「选择文件」，选择原来的 **`DroneFlamesLauncher.exe`**，再点「安装简中」。完成后使用原来的快捷方式打开启动器。
+4. 如需还原，同样从托盘完全退出，重新运行补丁工具并点「还原原版」。更新启动器前建议先还原。请保留当前用户目录中的原始资源备份，详见[启动器补丁说明](pc-0.42/launcher/README.txt)。
 
-| 位置 | 现在可以看到的中文内容 |
+社区工具未作 Windows 代码签名。可对照[校验值](SHA256SUMS.txt)，也可查看[工具源码](pc-0.42/launcher/LauncherPatch.cs)和[自行编译方法](docs/pc-0.42.md#编译启动器工具)。工具仅在本机运行，核对版本，备份原来的两套字体和两份媒体目录，应用两项界面偏好。遇到未知资源或非空个人外观定制时会停止。
+
+| 启动器设置 | 联机登录提示 |
 | --- | --- |
-| 创意工坊（模组与本地地图） | 当前目录中 16 个模组的名称、介绍、详情和标签，本地地图的地形与陆地占比，以及安装、更新和审核提示 |
-| 游戏内通知 | 军团与城市事件、建造失败原因、资源瓶颈、外交提案和收件箱中的条约效果 |
-| 国家与城市 | 外交列表及国家详情、贸易伙伴和积分榜中的国名，包括分裂后带方位的国名。改名框也会显示游戏生成的中文城名 |
-| 其他界面 | 建图和读档中的动态提示、外观与称号、部分模组的对局提示 |
+| [![中文版设置面板](docs/images/launcher-1.1.20/settings.png)](docs/images/launcher-1.1.20/settings.png) | [![未登录时可选离线游玩或登录并联机](docs/images/launcher-1.1.20/online.png)](docs/images/launcher-1.1.20/online.png) |
 
-| 模组目录 | 游戏内通知 |
-| --- | --- |
-| [![模组目录中的中文名称、介绍与作者](docs/images/workshop.png)](docs/images/workshop.png) | [![对局顶部显示军团与城市的中文消息](docs/images/notice.png)](docs/images/notice.png) |
-| **外交列表** | **条约提案** |
-| [![外交列表中的国家名称](docs/images/countries.png)](docs/images/countries.png) | [![收件箱中显示互不侵犯条约和违约后果](docs/images/treaty.png)](docs/images/treaty.png) |
+### 仍可能看到外文的地方
 
-点击图片可看大图。截图来自单机测试对局，通知与提案由测试触发。模组原作者的署名保留在界面中。
+启动器基础语言仍显示 English 或 Русский。部分动态文字靠本地字体显示中文，搜索、复制、屏幕朗读、悬停和系统提示可能保留原文。后续公告、长句换行、第三方模组、玩家输入、未触发的随机事件和视频画面内嵌文字也可能出现外文。两个 ZIP 都附带 **`Guide.html`**，可离线查找 1,151 条中英俄对照。
 
-### 菜单和教程
+### 和好友联机
 
-| 选择语言 | 新建对局 |
-| --- | --- |
-| [![语言菜单中的简体中文选项](docs/images/language.png)](docs/images/language.png) | [![新对局中的国旗、地图和开局选项](docs/images/setup.png)](docs/images/setup.png) |
+两人使用相同的游戏版本，各自从原启动器登录。房主可在「多人游戏 → 在线 → 创建房间」选择「通过代码」，好友从「在线 → 输入代码」加入。同一网络也可以尝试 LAN。具体操作见包内 `Guide.html`。
 
-主菜单、设置与键位、开局、建设、经济、军事、防空、舰队、贸易、外交和存档等界面均已适配。程序生成的国名、城市名等有 23,478 个中文显示名。
-
-**教程** 提供 139 条中文讲解。播放、暂停或拖动进度条时，旁边的金色标记会指向当前步骤。按空格暂停，上下方向键切换视频，Esc 返回。保留了原视频和声音，画面中仍可见内嵌的外文。
-
-![经济入门视频与同步中文讲解](docs/images/tutorial.png)
-
-## 切换语言和卸载
-
-- **切换语言**　进入「设置 → 语言」选择「简体中文」。英文界面对应 Settings → Language。
-- **临时停用**　退出游戏，把本补丁的 `override.cfg` 改名为 `override.cfg.df_zh_off`。恢复原名即可重新启用。
-- **卸载或升级游戏**　退出游戏，移走本补丁的 `override.cfg` 和 `df_zh` 文件夹。如果安装前另有配置，请还原备份。无需删除存档和游戏设置。
-
-仅在手动切换语言后，补丁才会将偏好写入独立的 `df_zh_language.cfg`。停用补丁后，原版继续使用原有的语言设置。
-
-## 已知范围与反馈
-
-本次复测了同一组 67 个界面状态。旧版有 82 条不同的文本含俄文字母，新版在这组界面中未再检出。另检查了单机建都、改名、存读档、原版读取测试存档和 22 段视频讲解。详见[测试范围与限制](docs/notes.md#验证范围)。
-
-多人部分只检查了本地菜单和登录、注册界面，未实联对战。玩家输入、后来更新的公告或模组内容、模组自行绘制的文字，以及原视频画面里的文字仍可能显示原文。
-
-欢迎[提交错译或显示问题](https://github.com/Wizard-CY/DroneFlames-ZH-CN/issues/new)。请附上游戏版本、进入该界面的步骤及去除个人信息的截图。
+补丁沿用原有登录和联机服务。此前单客户端已验证在线建房和 LAN 建房，**两个账号共同开局及进度同步尚未验证**。如需[反馈漏译或安装问题](https://github.com/Wizard-CY/DroneFlames-ZH-CN/issues/new)，请写明游戏和启动器版本、操作步骤及原文，上传截图前遮住账号、房间码和个人信息。
 
 ## 署名与致谢
 
 | 项目 | 贡献者与来源 |
 | --- | --- |
-| 原作《DroneFlames》 | SNAIPIX STUDIO · 游戏设计 Oleksandr Kolesnyk，主要开发 Oleksandr Posmarenko，军事技术顾问 Mykyta Povar |
-| PC 移植 | `@good_boy_irl`、`@droneflamesmod` 社区，加载页列出的主开发者为 `@nufxa` · [makkaX2/DroneFlames-PC-Port](https://github.com/makkaX2/DroneFlames-PC-Port) |
-| 模组资料 | [模组目录](https://github.com/makkaX2/DroneFlames-Mods)及[作者署名](CREDITS.txt) |
-| 基础中文词库 | [zxw0627/droneflames-web](https://github.com/zxw0627/droneflames-web) 中的 `zh.po` |
-| 本版汉化适配与维护 | **YunShan_You（悠云山）** |
+| 原作 DroneFlames | SNAIPIX STUDIO · 游戏设计 Oleksandr Kolesnyk，主要开发 Oleksandr Posmarenko，军事技术顾问 Mykyta Povar |
+| PC 移植与原启动器 | [Drone Flames PC](https://droneflames.fun/) · [@droneflamesmod](https://t.me/droneflamesmod) |
+| 简中补充、界面适配及维护 | **YunShan_You（悠云山）** · [Wizard-CY](https://github.com/Wizard-CY) |
+| 早期移植与名称规则 | @good_boy_irl、@nufxa 及 [makkaX2/DroneFlames-PC-Port](https://github.com/makkaX2/DroneFlames-PC-Port) |
+| 旧版中文词库与模组资料 | [zxw0627/droneflames-web](https://github.com/zxw0627/droneflames-web)、[模组目录](https://github.com/makkaX2/DroneFlames-Mods)及[目录所列作者](CREDITS.txt) |
+| 启动器界面字体 | DF Han UI、DF Han Head 基于 Noto Sans SC 修改，采用 [SIL OFL 1.1](pc-0.42/launcher/OFL.txt) |
 
-[完整署名](CREDITS.txt)　·　[来源、适配说明与校验方法](docs/notes.md)
+本项目由社区独立维护。原游戏和原有翻译的完整署名以游戏内名单为准。感谢原作者、移植团队和所有反馈问题的玩家。

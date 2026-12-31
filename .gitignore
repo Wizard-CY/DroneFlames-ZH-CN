@@ -18,3 +18,12 @@ __pycache__/
 .env.*
 .DS_Store
 Thumbs.db
+
+# Local build and QA artifacts
+*.pdb
+*.zip.tmp
+*.dfstage
+*.bak.*
+**/DFZH-Restore-1.1.20/
+**/config.json
+**/account.json

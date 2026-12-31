@@ -75,14 +75,14 @@ def verify(archive=None):
     print("OK: 3 patch files, 13,224 messages, 2,172 rules, 23,478 names, 22 tutorial clips, 139 cues")
     if archive:
         lines = (ROOT / "SHA256SUMS.txt").read_text("utf-8").splitlines()
-        check(len(lines) == 1 and lines[0].endswith("  DroneFlames-ZH-CN-PC-0.33.5.41-v1.1.0.zip"),
-              "release manifest")
+        lines = [line for line in lines if line.endswith("  DroneFlames-ZH-CN-PC-0.33.5.41-v1.1.0.zip")]
+        check(len(lines) == 1, "release manifest")
         expected = lines[0].split()[0]
         data = archive.read_bytes()
         check(hashlib.sha256(data).hexdigest() == expected, "release SHA-256")
         with ZipFile(io.BytesIO(data)) as z:
             verify_zip(z, [*FILES, "CREDITS.txt"])
-            check(z.read("CREDITS.txt") == (ROOT / "CREDITS.txt").read_bytes(), "CREDITS.txt")
+            check(z.read("CREDITS.txt") == (ROOT / "docs/credits-0.33.5.41.txt").read_bytes(), "CREDITS.txt")
             for name in FILES:
                 check(z.read(name) == (tree / name).read_bytes(), name)
         print("OK: release SHA-256, three patch files and CREDITS.txt match")
